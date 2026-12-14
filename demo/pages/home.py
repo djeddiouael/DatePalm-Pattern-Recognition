@@ -122,9 +122,9 @@ def monitor() -> None:
     if gate is not None:
         thr = gate.thresholds
         thr_body = (
-            _kv("OOD reject", f'>{thr.get("ood_reject_distance", "—")}')
-            + _kv("OOD uncertain", f'>{thr.get("ood_uncertain_distance", "—")}')
-            + _kv("Margin reject", f'<{thr.get("margin_reject", "—")}')
+            _kv("OOD reject", f'>{thr.get("ood_reject_distance", "—"):.1f}')
+            + _kv("OOD uncertain", f'>{thr.get("ood_uncertain_distance", "—"):.1f}')
+            + _kv("Margin reject", f'<{thr.get("margin_reject", "—"):.2f}')
             + _kv(i18n.t("mon.ref_set"),
                   f'{i18n.t("mon.ref_set_val", n=gate.n_val)} · val acc {gate.val_accuracy * 100:.1f}%')
         )
