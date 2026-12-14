@@ -1,0 +1,53 @@
+{
+    "critere_principal": "Accuracy de validation",
+    "criteres_secondaires": [
+        "F1-score macro",
+        "Balanced Accuracy",
+        "Temps de fit"
+    ],
+    "modele_recommande": {
+        "experience": "E2",
+        "modele": "SVM",
+        "hog_features": 8100,
+        "lbp_features": 160,
+        "total_features": 8260,
+        "accuracy_validation": 0.922306,
+        "balanced_accuracy": 0.920082,
+        "f1_macro": 0.920259,
+        "generalization_gap": 7.7694000000000045,
+        "temps_fit_secondes": 117.296152,
+        "erreurs": 31,
+        "fichier_modele": "E2_SVM.joblib",
+        "modele_sha256": "a19ea70466ed62951284c237961fe3d334c61e86e6cc1adf7a4e663ee2e5b446"
+    },
+    "alternative_haute_dimension": {
+        "experience": "E4",
+        "modele": "Random Forest",
+        "hog_features": 8100,
+        "lbp_features": 131072,
+        "total_features": 139172,
+        "accuracy_validation": 0.884712,
+        "balanced_accuracy": 0.882623,
+        "f1_macro": 0.882641,
+        "generalization_gap": 11.528799999999995,
+        "temps_fit_secondes": 33.272519,
+        "erreurs": 46,
+        "fichier_modele": "E4_Random Forest.joblib",
+        "modele_sha256": "74c84f622c5aabc8848a51b284ad334acfb61007bccc632138961ef496e1dd62"
+    },
+    "seuil_lbp_strict": 102400,
+    "mcnemar_holm": {
+        "E2_SVM_vs_E1_SVM": 0.375,
+        "E2_SVM_vs_E4_SVM": 0.00552466,
+        "E2_SVM_vs_E4_RF": 0.0474054
+    },
+    "split_sha256": "b45a7901d6bc26a34e321520fe5e2e864b429d286db963fd2708cd067155b270",
+    "resultats_sha256": "4e5ca5b29fbb9636abe89f0596194fec772ca390cc5d04378e277ef89bb2017b",
+    "modeles_audites": 8,
+    "entrainements_partiels": 36,
+    "images_train": 1861,
+    "images_validation": 399,
+    "images_test_reservees": 399,
+    "test_utilise": false,
+    "confirmation_split_equipe_requise": true
+}

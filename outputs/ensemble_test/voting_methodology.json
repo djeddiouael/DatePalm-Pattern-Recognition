@@ -1,0 +1,12 @@
+{
+  "method": "weighted voting",
+  "models": [
+    "svm_lbp",
+    "resnet50",
+    "simclr"
+  ],
+  "weights": null,
+  "tie_break": "canonical class order (lowest class index)",
+  "soft_voting_status": "skipped: Soft voting requires probability outputs for every model. Missing probabilities for: svm_lbp, resnet50, simclr",
+  "note": "Soft voting is executed only when every selected model provides validated class probabilities."
+}

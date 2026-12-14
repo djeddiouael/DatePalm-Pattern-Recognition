@@ -1,0 +1,92 @@
+{
+  "base_models": [
+    "svm_lbp",
+    "resnet50",
+    "simclr"
+  ],
+  "missing_or_unused_models": [],
+  "oof_train_samples": 1861,
+  "validation_samples": 399,
+  "meta_feature_mode": "one_hot",
+  "requested_meta_feature_mode": "auto",
+  "meta_classifier": {
+    "meta_classifier": "LogisticRegression",
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 1000,
+    "internal_cv": {
+      "n_splits": 5,
+      "shuffle": true,
+      "random_state": 42,
+      "metrics_on_oof_meta_features": {
+        "n_samples": 1861,
+        "labels": [
+          0,
+          1,
+          2
+        ],
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0,
+        "precision_weighted": 1.0,
+        "recall_weighted": 1.0,
+        "f1_weighted": 1.0,
+        "per_class": [
+          {
+            "class": 0,
+            "support": 665,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "correct": 665,
+            "errors": 0
+          },
+          {
+            "class": 1,
+            "support": 614,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "correct": 614,
+            "errors": 0
+          },
+          {
+            "class": 2,
+            "support": 582,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "correct": 582,
+            "errors": 0
+          }
+        ],
+        "confusion_matrix": [
+          [
+            665,
+            0,
+            0
+          ],
+          [
+            0,
+            614,
+            0
+          ],
+          [
+            0,
+            0,
+            582
+          ]
+        ]
+      }
+    },
+    "base_models_retrained": false
+  },
+  "leakage_controls": [
+    "Base models were not retrained.",
+    "Meta-classifier training uses only official train OOF base outputs and train labels.",
+    "Validation labels are used only for final evaluation, not for meta-feature generation.",
+    "Test split was not loaded or used."
+  ]
+}

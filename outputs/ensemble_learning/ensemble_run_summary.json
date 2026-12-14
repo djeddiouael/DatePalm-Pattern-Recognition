@@ -1,0 +1,32 @@
+{
+  "aligned_models": [
+    "svm_lbp",
+    "resnet50",
+    "simclr"
+  ],
+  "missing_models": [],
+  "voting": {
+    "hard_voting": {
+      "predictions": "C:\\Users\\dell\\DatePalm-Recognition-Research\\outputs\\ensemble\\voting_hard_predictions.csv",
+      "metrics": "C:\\Users\\dell\\DatePalm-Recognition-Research\\outputs\\ensemble\\voting_hard_metrics.json",
+      "accuracy": 1.0,
+      "f1_macro": 1.0
+    }
+  },
+  "soft_voting_status": "skipped: Soft voting requires probability outputs for every model. Missing probabilities for: svm_lbp, resnet50, simclr",
+  "stacking": {
+    "status": "completed",
+    "models": [
+      "svm_lbp",
+      "resnet50",
+      "simclr"
+    ],
+    "missing": [],
+    "meta_feature_mode": "one_hot",
+    "accuracy": 1.0,
+    "f1_macro": 1.0,
+    "predictions_path": "C:\\Users\\dell\\DatePalm-Recognition-Research\\outputs\\ensemble\\stacking_val_predictions.csv",
+    "model_path": "C:\\Users\\dell\\DatePalm-Recognition-Research\\outputs\\ensemble\\stacking_meta_model.joblib"
+  },
+  "ensemble_output_dir": "C:\\Users\\dell\\DatePalm-Recognition-Research\\outputs\\ensemble"
+}

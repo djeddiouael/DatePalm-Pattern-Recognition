@@ -1,0 +1,9 @@
+Expérience,Modèle,Images évaluées,Prédictions correctes,Prédictions incorrectes,Accuracy (%),Taux d'erreur (%)
+E2,SVM,399,368,31,92.230576,7.769424
+E1,SVM,399,365,34,91.478697,8.521303
+E2,Random Forest,399,357,42,89.473684,10.526316
+E1,Random Forest,399,353,46,88.471178,11.528822
+E3,Random Forest,399,353,46,88.471178,11.528822
+E4,Random Forest,399,353,46,88.471178,11.528822
+E3,SVM,399,348,51,87.218045,12.781955
+E4,SVM,399,344,55,86.215539,13.784461

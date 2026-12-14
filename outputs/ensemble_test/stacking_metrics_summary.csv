@@ -1,0 +1,2 @@
+model,n_samples,accuracy,balanced_accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted
+stacking_logistic_regression,399,0.99749373,0.99747475,0.99735450,0.99747475,0.99740455,0.99751363,0.99749373,0.99749396

@@ -1,0 +1,49 @@
+Expérience,Modèle,Classe réelle,Classe prédite,Nombre d'erreurs,Taux (%)
+E1,SVM,Brown Leaf Spot,Healthy,3,2.09790210
+E1,SVM,Brown Leaf Spot,White Cochineal,4,2.79720280
+E1,SVM,Healthy,Brown Leaf Spot,2,1.51515152
+E1,SVM,Healthy,White Cochineal,9,6.81818182
+E1,SVM,White Cochineal,Brown Leaf Spot,4,3.22580645
+E1,SVM,White Cochineal,Healthy,12,9.67741935
+E1,Random Forest,Brown Leaf Spot,Healthy,3,2.09790210
+E1,Random Forest,Brown Leaf Spot,White Cochineal,4,2.79720280
+E1,Random Forest,Healthy,Brown Leaf Spot,5,3.78787879
+E1,Random Forest,Healthy,White Cochineal,15,11.36363636
+E1,Random Forest,White Cochineal,Brown Leaf Spot,7,5.64516129
+E1,Random Forest,White Cochineal,Healthy,12,9.67741935
+E2,SVM,Brown Leaf Spot,Healthy,2,1.39860140
+E2,SVM,Brown Leaf Spot,White Cochineal,3,2.09790210
+E2,SVM,Healthy,Brown Leaf Spot,1,0.75757576
+E2,SVM,Healthy,White Cochineal,9,6.81818182
+E2,SVM,White Cochineal,Brown Leaf Spot,5,4.03225806
+E2,SVM,White Cochineal,Healthy,11,8.87096774
+E2,Random Forest,Brown Leaf Spot,Healthy,5,3.49650350
+E2,Random Forest,Brown Leaf Spot,White Cochineal,4,2.79720280
+E2,Random Forest,Healthy,Brown Leaf Spot,5,3.78787879
+E2,Random Forest,Healthy,White Cochineal,11,8.33333333
+E2,Random Forest,White Cochineal,Brown Leaf Spot,5,4.03225806
+E2,Random Forest,White Cochineal,Healthy,12,9.67741935
+E3,SVM,Brown Leaf Spot,Healthy,1,0.69930070
+E3,SVM,Brown Leaf Spot,White Cochineal,16,11.18881119
+E3,SVM,Healthy,Brown Leaf Spot,1,0.75757576
+E3,SVM,Healthy,White Cochineal,25,18.93939394
+E3,SVM,White Cochineal,Brown Leaf Spot,5,4.03225806
+E3,SVM,White Cochineal,Healthy,3,2.41935484
+E3,Random Forest,Brown Leaf Spot,Healthy,2,1.39860140
+E3,Random Forest,Brown Leaf Spot,White Cochineal,5,3.49650350
+E3,Random Forest,Healthy,Brown Leaf Spot,3,2.27272727
+E3,Random Forest,Healthy,White Cochineal,15,11.36363636
+E3,Random Forest,White Cochineal,Brown Leaf Spot,13,10.48387097
+E3,Random Forest,White Cochineal,Healthy,8,6.45161290
+E4,SVM,Brown Leaf Spot,Healthy,1,0.69930070
+E4,SVM,Brown Leaf Spot,White Cochineal,15,10.48951049
+E4,SVM,Healthy,Brown Leaf Spot,1,0.75757576
+E4,SVM,Healthy,White Cochineal,27,20.45454545
+E4,SVM,White Cochineal,Brown Leaf Spot,8,6.45161290
+E4,SVM,White Cochineal,Healthy,3,2.41935484
+E4,Random Forest,Brown Leaf Spot,Healthy,1,0.69930070
+E4,Random Forest,Brown Leaf Spot,White Cochineal,7,4.89510490
+E4,Random Forest,Healthy,Brown Leaf Spot,3,2.27272727
+E4,Random Forest,Healthy,White Cochineal,18,13.63636364
+E4,Random Forest,White Cochineal,Brown Leaf Spot,9,7.25806452
+E4,Random Forest,White Cochineal,Healthy,8,6.45161290

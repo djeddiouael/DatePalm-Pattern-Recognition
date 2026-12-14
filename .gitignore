@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (images are not uploaded to GitHub)
+data/raw/
+data/processed/
+data/splits/*
+!data/splits/splits.json
+!data/splits/split_70_15_15_seed42.json
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+results/models/
+results/checkpoints/
+
+# Experiment outputs
+# results/metrics/*.csv
+# results/figures/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Demo runtime
+streamlit.log
+
+# Demo runtime data
+demo/data/

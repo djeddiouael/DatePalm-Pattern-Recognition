@@ -1,0 +1,15 @@
+{
+  "mode": "one_hot",
+  "feature_names": [
+    "svm_lbp__pred_class_0",
+    "svm_lbp__pred_class_1",
+    "svm_lbp__pred_class_2",
+    "resnet50__pred_class_0",
+    "resnet50__pred_class_1",
+    "resnet50__pred_class_2",
+    "simclr__pred_class_0",
+    "simclr__pred_class_1",
+    "simclr__pred_class_2"
+  ],
+  "n_features": 9
+}

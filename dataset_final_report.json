@@ -1,0 +1,43 @@
+{
+  "dataset_name": "Biskra Date Palm Leaf Image Dataset",
+  "source": "https://data.mendeley.com/datasets/87p453bmkc/1",
+  "inspection_date": "2026-12-08T15:19:39.646237",
+  "total_images_raw": 2902,
+  "class_counts_raw": {
+    "Brown_Leaf_Spot_Mycosphaerella_tassiana": 950,
+    "Healthy_Leaves_Date_Palm": 1000,
+    "White_Cochineal_Parlatoria_blanchardi": 952
+  },
+  "file_extensions": {
+    ".jpg": 1847,
+    ".jpeg": 1043,
+    ".png": 12
+  },
+  "color_modes": "All RGB except 12 PNG (RGBA)",
+  "corrupted_images": 0,
+  "duplicate_analysis": {
+    "total_duplicate_groups": 187,
+    "total_images_involved": 418,
+    "extra_copies": 231,
+    "cross_class_groups": 0,
+    "same_class_groups": 187,
+    "distribution": {
+      "White_Cochineal_Parlatoria_blanchardi": 231,
+      "Healthy_Leaves_Date_Palm": 187,
+      "Brown_Leaf_Spot_Mycosphaerella_tassiana": 0
+    }
+  },
+  "cleaning_decisions": {
+    "remove_duplicates": "Keep 1 copy per duplicate group; remove 231 extra copies",
+    "remove_png": "Exclude 12 RGBA PNG images (non-photographic, likely processed)",
+    "reasoning": "Prevent unrealistic inflation of evaluation metrics and ensure data diversity"
+  },
+  "final_class_counts": {
+    "Brown_Leaf_Spot_Mycosphaerella_tassiana": 950,
+    "Healthy_Leaves_Date_Palm": 801,
+    "White_Cochineal_Parlatoria_blanchardi": 721
+  },
+  "final_total_images": 2472,
+  "imbalance_note": "Moderate imbalance (950 vs 721). Use Macro-F1 and Balanced Accuracy as primary metrics.",
+  "research_note": "Duplicates were concentrated in White_Cochineal and Healthy classes, suggesting less diverse data collection for these classes. Documented for research transparency."
+}

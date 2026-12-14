@@ -1,0 +1,4 @@
+true_class,hard_voting,resnet50,simclr,stacking_logistic_regression,svm_lbp,worst_model,best_model
+0,0.00000000,0.00000000,0.00000000,0.00000000,0.03496503,svm_lbp,hard_voting
+1,0.00000000,0.00000000,0.00000000,0.00000000,0.07575758,svm_lbp,hard_voting
+2,0.00000000,0.00000000,0.00000000,0.00000000,0.12903226,svm_lbp,hard_voting

@@ -1,0 +1,7 @@
+model,true_class,predicted_class,count,model_errors,rate_within_model_errors
+svm_lbp,White Cochineal,Healthy,11,31,0.35483871
+svm_lbp,Healthy,White Cochineal,9,31,0.29032258
+svm_lbp,White Cochineal,Brown Leaf Spot,5,31,0.16129032
+svm_lbp,Brown Leaf Spot,White Cochineal,3,31,0.09677419
+svm_lbp,Brown Leaf Spot,Healthy,2,31,0.06451613
+svm_lbp,Healthy,Brown Leaf Spot,1,31,0.03225806

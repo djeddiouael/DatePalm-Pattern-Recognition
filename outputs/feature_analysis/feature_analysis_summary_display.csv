@@ -1,0 +1,4 @@
+model,n_samples,n_features,pca_components,variance_pc1,variance_pc2,variance_first10,silhouette_pca10,tsne_perplexity,alignment_method,source
+simclr,399,2048,50,0.16521820425987244,0.13840481638908386,0.7370410561561584,0.3031206727027893,30.0,positional_unverified,C:\Users\dell\DatePalm-Recognition-Research\results\metrics\ensemble_inputs\simclr_optimized_val_features.npy
+resnet50,399,2048,50,0.12250395119190216,0.10005046427249908,0.44121456146240234,0.3112068176269531,30.0,positional_unverified,C:\Users\dell\DatePalm-Recognition-Research\results\metrics\ensemble_inputs\resnet50_val_features.npy
+svm_lbp,399,8110,50,0.11195392161607742,0.08719195425510406,0.3922407925128937,0.04079695791006088,30.0,positional_unverified,C:\Users\dell\DatePalm-Recognition-Research\results\checkpoints\features_hog_lbp.npz

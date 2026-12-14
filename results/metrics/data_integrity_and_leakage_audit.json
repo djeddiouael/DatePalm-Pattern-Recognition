@@ -1,0 +1,134 @@
+{
+  "total_clean_images": 2659,
+  "class_distribution": {
+    "train": {
+      "Brown_Leaf_Spot_Mycosphaerella_tassiana": 665,
+      "Healthy_Leaves_Date_Palm": 614,
+      "White_Cochineal_Parlatoria_blanchardi": 582
+    },
+    "val": {
+      "Healthy_Leaves_Date_Palm": 132,
+      "Brown_Leaf_Spot_Mycosphaerella_tassiana": 143,
+      "White_Cochineal_Parlatoria_blanchardi": 124
+    },
+    "test": {
+      "Brown_Leaf_Spot_Mycosphaerella_tassiana": 142,
+      "Healthy_Leaves_Date_Palm": 132,
+      "White_Cochineal_Parlatoria_blanchardi": 125
+    }
+  },
+  "exact_md5_leakage_count": {
+    "val": 0,
+    "test": 0
+  },
+  "near_duplicate_dhash_le4_count": {
+    "val": 68,
+    "test": 89
+  },
+  "sample_near_duplicates": {
+    "val": [
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (710).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (21).jpg",
+        0
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (536).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (569).jpeg",
+        3
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (536).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (573).jpeg",
+        2
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (536).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (412).jpeg",
+        0
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (536).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (544).jpeg",
+        4
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (536).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (409).jpeg",
+        0
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (536).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (511).jpeg",
+        3
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (536).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (541).jpeg",
+        1
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (536).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (474).jpeg",
+        3
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (248).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (123).jpeg",
+        3
+      ]
+    ],
+    "test": [
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (635).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (569).jpeg",
+        4
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (635).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (573).jpeg",
+        3
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (635).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (518).jpeg",
+        3
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (635).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (414).jpeg",
+        1
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (635).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (681).jpeg",
+        4
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (635).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (544).jpeg",
+        3
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (635).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (73).jpeg",
+        4
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (635).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (694).jpeg",
+        3
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (635).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (23).jpeg",
+        4
+      ],
+      [
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (635).jpeg",
+        "Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (506).jpeg",
+        4
+      ]
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+model,true_class,class_name,support,errors,error_rate
+svm_lbp,0,Brown Leaf Spot,143,5,0.03496503
+svm_lbp,1,Healthy,132,10,0.07575758
+svm_lbp,2,White Cochineal,124,16,0.12903226
+resnet50,0,Brown Leaf Spot,143,0,0.00000000
+resnet50,1,Healthy,132,0,0.00000000
+resnet50,2,White Cochineal,124,0,0.00000000
+simclr,0,Brown Leaf Spot,143,0,0.00000000
+simclr,1,Healthy,132,0,0.00000000
+simclr,2,White Cochineal,124,0,0.00000000
+hard_voting,0,Brown Leaf Spot,143,0,0.00000000
+hard_voting,1,Healthy,132,0,0.00000000
+hard_voting,2,White Cochineal,124,0,0.00000000
+stacking_logistic_regression,0,Brown Leaf Spot,143,0,0.00000000
+stacking_logistic_regression,1,Healthy,132,0,0.00000000
+stacking_logistic_regression,2,White Cochineal,124,0,0.00000000

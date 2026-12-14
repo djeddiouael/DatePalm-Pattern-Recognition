@@ -1,0 +1,4 @@
+Modèle A,Modèle B,A correct / B incorrect,A incorrect / B correct,Différence Accuracy (points),p-value brute,p-value Holm,Significatif à 5 %
+E2 — SVM,E1 — SVM,4,1,0.75187970,0.37500000,0.37500000,False
+E2 — SVM,E4 — SVM,40,16,6.01503759,0.00184155,0.00552466,True
+E2 — SVM,E4 — Random Forest,27,12,3.75939850,0.02370270,0.04740540,True

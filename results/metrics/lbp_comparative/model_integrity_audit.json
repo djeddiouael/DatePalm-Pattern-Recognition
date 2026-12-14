@@ -1,0 +1,9 @@
+{
+    "split_sha256": "b45a7901d6bc26a34e321520fe5e2e864b429d286db963fd2708cd067155b270",
+    "resultats_sha256": "4e5ca5b29fbb9636abe89f0596194fec772ca390cc5d04378e277ef89bb2017b",
+    "experiences": 8,
+    "experiences_valides": 8,
+    "nouvel_entrainement": false,
+    "test_utilise": false,
+    "verification": "Reproduction des prédictions de validation et recalcul des métriques sauvegardées."
+}

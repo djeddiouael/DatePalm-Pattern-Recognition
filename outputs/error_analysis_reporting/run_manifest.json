@@ -1,0 +1,64 @@
+{
+  "config": {
+    "environment": "auto",
+    "repo_root": "C:\\Users\\dell\\DatePalm-Recognition-Research",
+    "phase_root": "C:\\Users\\dell\\DatePalm-Recognition-Research",
+    "data_root": null,
+    "dataset_dir": null,
+    "results_root": null,
+    "output_dir": null,
+    "split_path": null,
+    "labels_path": null,
+    "allow_positional_alignment": true,
+    "allow_unverified_positional_alignment": true,
+    "ensemble_model_names": [
+      "svm_lbp",
+      "resnet50",
+      "simclr"
+    ],
+    "require_all_ensemble_models": false,
+    "enable_soft_voting": true,
+    "ensemble_weights": null,
+    "stacking_meta_features": "auto",
+    "stacking_oof_attestation": false,
+    "random_state": 42,
+    "cv_folds": 5,
+    "pca_components": 50,
+    "visualization_components": 2,
+    "tsne_input_components": 50,
+    "tsne_perplexity": 30.0,
+    "figure_dpi": 300,
+    "simclr_variant": "optimized",
+    "image_extensions": [
+      ".jpg",
+      ".jpeg",
+      ".png"
+    ]
+  },
+  "paths": {
+    "repo_root": "C:\\Users\\dell\\DatePalm-Recognition-Research",
+    "phase_root": "C:\\Users\\dell\\DatePalm-Recognition-Research",
+    "data_root": null,
+    "dataset_dir": null,
+    "results_root": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results",
+    "output_dir": "C:\\Users\\dell\\DatePalm-Recognition-Research\\outputs",
+    "split_path": "C:\\Users\\dell\\DatePalm-Recognition-Research\\data\\splits\\split_70_15_15_seed42.json"
+  },
+  "split_sha256": "b45a7901d6bc26a34e321520fe5e2e864b429d286db963fd2708cd067155b270",
+  "aligned_models": [
+    "svm_lbp",
+    "resnet50",
+    "simclr"
+  ],
+  "missing_models": [],
+  "missing_predictions": [],
+  "missing_features": [],
+  "missing_stacking": [],
+  "ensemble_prediction_sets": [
+    "hard_voting",
+    "stacking_logistic_regression"
+  ],
+  "best_model": "resnet50",
+  "best_accuracy": 1.0,
+  "best_f1_macro": 1.0
+}

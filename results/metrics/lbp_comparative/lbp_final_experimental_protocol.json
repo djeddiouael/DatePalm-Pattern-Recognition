@@ -1,0 +1,261 @@
+{
+    "projet": "Date Palm Recognition Research",
+    "responsable": "Thileli Baloul",
+    "branche_github": "thileli",
+    "notebook": "lbp_comparative_study.ipynb",
+    "date_audit_utc": "2026-12-09T20:23:02.924568+00:00",
+    "dataset": {
+        "total_images": 2659,
+        "train": 1861,
+        "validation": 399,
+        "test_reserve": 399,
+        "random_seed": 42,
+        "class_to_idx": {
+            "Brown_Leaf_Spot_Mycosphaerella_tassiana": 0,
+            "Healthy_Leaves_Date_Palm": 1,
+            "White_Cochineal_Parlatoria_blanchardi": 2
+        },
+        "split_sha256": "b45a7901d6bc26a34e321520fe5e2e864b429d286db963fd2708cd067155b270"
+    },
+    "pretraitement": {
+        "mode": "Niveaux de gris",
+        "resolution": [
+            128,
+            128
+        ]
+    },
+    "hog": {
+        "caracteristiques": 8100,
+        "orientations": 9,
+        "pixels_per_cell": [
+            8,
+            8
+        ],
+        "cells_per_block": [
+            2,
+            2
+        ]
+    },
+    "configurations_lbp": {
+        "E1": {
+            "description": "Global LBP Uniform",
+            "P": 8,
+            "rayons": [
+                1
+            ],
+            "lbp_features": 10,
+            "total_features": 8110
+        },
+        "E2": {
+            "description": "Spatial LBP Uniform 4x4",
+            "P": 8,
+            "rayons": [
+                1
+            ],
+            "lbp_features": 160,
+            "total_features": 8260
+        },
+        "E3": {
+            "description": "Spatial LBP Default 16x16",
+            "P": 8,
+            "rayons": [
+                1
+            ],
+            "lbp_features": 65536,
+            "total_features": 73636
+        },
+        "E4": {
+            "description": "Multi-scale Spatial LBP 16x16",
+            "P": 8,
+            "rayons": [
+                1,
+                2
+            ],
+            "lbp_features": 131072,
+            "total_features": 139172
+        }
+    },
+    "classificateurs": {
+        "SVM": {
+            "kernel": "rbf",
+            "C": 10,
+            "gamma": "scale",
+            "standardisation": {
+                "with_mean": false,
+                "with_std": true,
+                "ajustement": "Train uniquement"
+            }
+        },
+        "Random Forest": {
+            "n_estimators": 200,
+            "criterion": "gini",
+            "max_features": "sqrt",
+            "bootstrap": true,
+            "random_state": 42
+        }
+    },
+    "experiences_principales": 8,
+    "learning_curves": {
+        "entrainements_partiels": 36,
+        "points_complets_reutilises": 3,
+        "tailles": [
+            20,
+            40,
+            60,
+            80,
+            100
+        ],
+        "seeds": [
+            42,
+            43,
+            44
+        ],
+        "validation": "Fixe",
+        "protocole": {
+            "version": "learning_curves_v1",
+            "split_sha256": "b45a7901d6bc26a34e321520fe5e2e864b429d286db963fd2708cd067155b270",
+            "resultats_sha256": "4e5ca5b29fbb9636abe89f0596194fec772ca390cc5d04378e277ef89bb2017b",
+            "baseline_sha256": "e32e65b8bead658cc369f88ffc82686bcf1543731c4fb147bc8f1ad4df28c2c1",
+            "lbp_train_sha256": "15918c70e00159ef61ce4d00ad8dd5cf8cbf36e4edab06d40695a4145231611f",
+            "lbp_val_sha256": "0d8be600515254ea604c5e2d9b5dc6c5b672fb50355b433858ab8462e51ad757",
+            "modeles": {
+                "E1_SVM": "996957cb484553df4975fe59aa5a7c56e30ab60b0ef1dc4d6f0343bbbebf8860",
+                "E2_SVM": "a19ea70466ed62951284c237961fe3d334c61e86e6cc1adf7a4e663ee2e5b446",
+                "E4_Random Forest": "74c84f622c5aabc8848a51b284ad334acfb61007bccc632138961ef496e1dd62"
+            },
+            "tailles": [
+                20,
+                40,
+                60,
+                80,
+                100
+            ],
+            "seeds": [
+                42,
+                43,
+                44
+            ],
+            "strategie": "Sous-ensembles stratifies imbriques",
+            "validation": "Fixe, 399 images",
+            "point_100": "Resultat original audite",
+            "test_utilise": false,
+            "versions": {
+                "numpy": "2.4.6",
+                "scipy": "1.16.3",
+                "scikit_learn": "1.6.1",
+                "joblib": "1.6.0"
+            }
+        }
+    },
+    "selection": {
+        "critere_principal": "Accuracy de validation",
+        "criteres_secondaires": [
+            "F1-score macro",
+            "Balanced Accuracy",
+            "Temps de fit"
+        ],
+        "modele_recommande": {
+            "experience": "E2",
+            "modele": "SVM",
+            "hog_features": 8100,
+            "lbp_features": 160,
+            "total_features": 8260,
+            "accuracy_validation": 0.922306,
+            "balanced_accuracy": 0.920082,
+            "f1_macro": 0.920259,
+            "generalization_gap": 7.7694000000000045,
+            "temps_fit_secondes": 117.296152,
+            "erreurs": 31,
+            "fichier_modele": "E2_SVM.joblib",
+            "modele_sha256": "a19ea70466ed62951284c237961fe3d334c61e86e6cc1adf7a4e663ee2e5b446"
+        },
+        "alternative_haute_dimension": {
+            "experience": "E4",
+            "modele": "Random Forest",
+            "hog_features": 8100,
+            "lbp_features": 131072,
+            "total_features": 139172,
+            "accuracy_validation": 0.884712,
+            "balanced_accuracy": 0.882623,
+            "f1_macro": 0.882641,
+            "generalization_gap": 11.528799999999995,
+            "temps_fit_secondes": 33.272519,
+            "erreurs": 46,
+            "fichier_modele": "E4_Random Forest.joblib",
+            "modele_sha256": "74c84f622c5aabc8848a51b284ad334acfb61007bccc632138961ef496e1dd62"
+        },
+        "seuil_lbp_strict": 102400,
+        "mcnemar_holm": {
+            "E2_SVM_vs_E1_SVM": 0.375,
+            "E2_SVM_vs_E4_SVM": 0.00552466,
+            "E2_SVM_vs_E4_RF": 0.0474054
+        },
+        "split_sha256": "b45a7901d6bc26a34e321520fe5e2e864b429d286db963fd2708cd067155b270",
+        "resultats_sha256": "4e5ca5b29fbb9636abe89f0596194fec772ca390cc5d04378e277ef89bb2017b",
+        "modeles_audites": 8,
+        "entrainements_partiels": 36,
+        "images_train": 1861,
+        "images_validation": 399,
+        "images_test_reservees": 399,
+        "test_utilise": false,
+        "confirmation_split_equipe_requise": true
+    },
+    "analyse_statistique": {
+        "test": "McNemar exact bilatéral",
+        "correction": "Holm",
+        "seuil": 0.05,
+        "nature": "Exploratoire"
+    },
+    "reproductibilite": {
+        "modeles_audites": 8,
+        "predictions_validation_reproduites": 3192,
+        "versions_learning_curves": {
+            "numpy": "2.4.6",
+            "scipy": "1.16.3",
+            "scikit_learn": "1.6.1",
+            "joblib": "1.6.0"
+        }
+    },
+    "inspection_visuelle": {
+        "images_mal_classees": 31,
+        "planches_sauvegardees": 3,
+        "analyse_qualitative": "Préliminaire — planche 1"
+    },
+    "verification_finale": {
+        "fichiers_attendus": 99,
+        "fichiers_valides": 99,
+        "anomalies": 0,
+        "statut": "OK"
+    },
+    "comparaison_split_partage": [
+        {
+            "fichier": "/content/drive/MyDrive/DatePalm-Recognition-Research/data/splits/splits.json",
+            "statut": "NON COMPARABLE",
+            "affectations_identiques": null,
+            "ordre_identique": null,
+            "indices_classes_identiques": null,
+            "detail": "Structure incompatible : "
+        },
+        {
+            "fichier": "/content/drive/MyDrive/DatePalm-Recognition-Research (1)/data/splits/splits.json",
+            "statut": "NON COMPARABLE",
+            "affectations_identiques": null,
+            "ordre_identique": null,
+            "indices_classes_identiques": null,
+            "detail": "Structure incompatible : "
+        }
+    ],
+    "confirmation_split_equipe_requise": true,
+    "test_utilise": false,
+    "nouvel_entrainement": false,
+    "publication_github": false,
+    "limites": [
+        "Sélection des modèles sur la validation.",
+        "Indépendance des observations non démontrée.",
+        "Absence d'évaluation finale sur le test.",
+        "Analyse qualitative complète à poursuivre.",
+        "Effet isolé de la dimension LBP non démontré.",
+        "Concordance du dataset partagé à confirmer."
+    ],
+    "manifest_sha256": "bcdc30f742b08195e10cea649d6b237d6091ccf946a7ae29cc6ba41a34af58d3"
+}

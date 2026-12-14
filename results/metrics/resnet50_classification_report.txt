@@ -1,0 +1,9 @@
+                                         precision    recall  f1-score   support
+
+Brown_Leaf_Spot_Mycosphaerella_tassiana     1.0000    1.0000    1.0000       143
+               Healthy_Leaves_Date_Palm     1.0000    0.9848    0.9924       132
+  White_Cochineal_Parlatoria_blanchardi     0.9841    1.0000    0.9920       124
+
+                               accuracy                         0.9950       399
+                              macro avg     0.9947    0.9949    0.9948       399
+                           weighted avg     0.9951    0.9950    0.9950       399

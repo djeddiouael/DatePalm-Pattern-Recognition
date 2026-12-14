@@ -1,0 +1,13 @@
+{
+  "model": "simclr",
+  "n_samples": 399,
+  "n_features": 2048,
+  "pca_components": 50,
+  "variance_pc1": 0.16521820425987244,
+  "variance_pc2": 0.13840481638908386,
+  "variance_first10": 0.7370410561561584,
+  "silhouette_pca10": 0.3031206727027893,
+  "tsne_perplexity": 30.0,
+  "alignment_method": "positional_unverified",
+  "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\metrics\\ensemble_inputs\\simclr_optimized_val_features.npy"
+}

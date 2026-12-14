@@ -1,0 +1,94 @@
+{
+    "projet": "Date Palm Recognition Research",
+    "responsable": "Thileli",
+    "branche": "thileli",
+    "approche": "Classical Baseline - HOG + LBP",
+    "dataset": {
+        "nom": "dataset_clean",
+        "split": "split_70_15_15_seed42.json",
+        "split_sha256": "b45a7901d6bc26a34e321520fe5e2e864b429d286db963fd2708cd067155b270",
+        "random_seed": 42,
+        "class_to_idx": {
+            "Brown_Leaf_Spot_Mycosphaerella_tassiana": 0,
+            "Healthy_Leaves_Date_Palm": 1,
+            "White_Cochineal_Parlatoria_blanchardi": 2
+        },
+        "nombre_total": 2659,
+        "train": 1861,
+        "validation": 399,
+        "test": 399,
+        "test_utilise": false
+    },
+    "pretraitement": {
+        "dimensions": [
+            128,
+            128
+        ],
+        "mode": "Niveaux de gris",
+        "interpolation": "BILINEAR",
+        "correction_exif": true,
+        "type": "uint8"
+    },
+    "HOG": {
+        "orientations": 9,
+        "pixels_per_cell": [
+            8,
+            8
+        ],
+        "cells_per_block": [
+            2,
+            2
+        ],
+        "block_norm": "L2-Hys",
+        "feature_vector": true,
+        "nombre_caracteristiques": 8100
+    },
+    "LBP": {
+        "P": 8,
+        "R": 1,
+        "method": "uniform",
+        "histogramme_normalise": true,
+        "nombre_caracteristiques": 10
+    },
+    "fusion": {
+        "methode": "Concatenation HOG + LBP",
+        "nombre_caracteristiques": 8110
+    },
+    "SVM": {
+        "kernel": "rbf",
+        "C": 10,
+        "gamma": "scale",
+        "max_iter": -1,
+        "standardisation": "StandardScaler",
+        "standardisation_ajustee_sur": "train",
+        "temps_entrainement_s": 24.14699846099984
+    },
+    "Random_Forest": {
+        "n_estimators": 200,
+        "criterion": "gini",
+        "max_features": "sqrt",
+        "bootstrap": true,
+        "random_state": 42,
+        "n_jobs": -1,
+        "temps_entrainement_s": 39.67141570300009
+    },
+    "evaluation": {
+        "ensemble": "validation",
+        "metriques_principales": [
+            "F1-score macro",
+            "Balanced Accuracy"
+        ],
+        "doublons_inter_ensembles": "Verification du contenu non effectuee"
+    },
+    "environnement": {
+        "plateforme": "Google Colab",
+        "processeur": "CPU",
+        "python": "3.13.18",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.6.1",
+        "scikit_image": "0.25.2",
+        "pillow": "13.0.0",
+        "pandas": "2.2.3",
+        "joblib": "1.6.0"
+    }
+}

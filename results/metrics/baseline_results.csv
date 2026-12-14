@@ -1,0 +1,3 @@
+Modèle,Accuracy,Balanced Accuracy,Précision macro,Rappel macro,F1-score macro,Temps entraînement (s)
+SVM,0.917293,0.915225,0.915916,0.915225,0.915424,24.146998
+Random Forest,0.884712,0.882103,0.882528,0.882103,0.882116,39.671416

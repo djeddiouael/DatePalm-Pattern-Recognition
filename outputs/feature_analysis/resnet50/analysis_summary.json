@@ -1,0 +1,13 @@
+{
+  "model": "resnet50",
+  "n_samples": 399,
+  "n_features": 2048,
+  "pca_components": 50,
+  "variance_pc1": 0.12250395119190216,
+  "variance_pc2": 0.10005046427249908,
+  "variance_first10": 0.44121456146240234,
+  "silhouette_pca10": 0.3112068176269531,
+  "tsne_perplexity": 30.0,
+  "alignment_method": "positional_unverified",
+  "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\metrics\\ensemble_inputs\\resnet50_val_features.npy"
+}

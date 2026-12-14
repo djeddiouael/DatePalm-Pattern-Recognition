@@ -1,0 +1,13 @@
+{
+  "model": "svm_lbp",
+  "n_samples": 399,
+  "n_features": 8110,
+  "pca_components": 50,
+  "variance_pc1": 0.11195392161607742,
+  "variance_pc2": 0.08719195425510406,
+  "variance_first10": 0.3922407925128937,
+  "silhouette_pca10": 0.04079695791006088,
+  "tsne_perplexity": 30.0,
+  "alignment_method": "positional_unverified",
+  "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\checkpoints\\features_hog_lbp.npz"
+}

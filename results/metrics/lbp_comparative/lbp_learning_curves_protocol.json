@@ -1,0 +1,35 @@
+{
+    "version": "learning_curves_v1",
+    "split_sha256": "b45a7901d6bc26a34e321520fe5e2e864b429d286db963fd2708cd067155b270",
+    "resultats_sha256": "4e5ca5b29fbb9636abe89f0596194fec772ca390cc5d04378e277ef89bb2017b",
+    "baseline_sha256": "e32e65b8bead658cc369f88ffc82686bcf1543731c4fb147bc8f1ad4df28c2c1",
+    "lbp_train_sha256": "15918c70e00159ef61ce4d00ad8dd5cf8cbf36e4edab06d40695a4145231611f",
+    "lbp_val_sha256": "0d8be600515254ea604c5e2d9b5dc6c5b672fb50355b433858ab8462e51ad757",
+    "modeles": {
+        "E1_SVM": "996957cb484553df4975fe59aa5a7c56e30ab60b0ef1dc4d6f0343bbbebf8860",
+        "E2_SVM": "a19ea70466ed62951284c237961fe3d334c61e86e6cc1adf7a4e663ee2e5b446",
+        "E4_Random Forest": "74c84f622c5aabc8848a51b284ad334acfb61007bccc632138961ef496e1dd62"
+    },
+    "tailles": [
+        20,
+        40,
+        60,
+        80,
+        100
+    ],
+    "seeds": [
+        42,
+        43,
+        44
+    ],
+    "strategie": "Sous-ensembles stratifies imbriques",
+    "validation": "Fixe, 399 images",
+    "point_100": "Resultat original audite",
+    "test_utilise": false,
+    "versions": {
+        "numpy": "2.4.6",
+        "scipy": "1.16.3",
+        "scikit_learn": "1.6.1",
+        "joblib": "1.6.0"
+    }
+}

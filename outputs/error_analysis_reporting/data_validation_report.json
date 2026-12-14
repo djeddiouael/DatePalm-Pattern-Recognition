@@ -1,0 +1,165 @@
+{
+  "status": "PASS_WITH_WARNINGS",
+  "error_count": 0,
+  "warning_count": 4,
+  "issues": [
+    {
+      "severity": "INFO",
+      "check": "split_file",
+      "message": "Official split loaded",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\data\\splits\\split_70_15_15_seed42.json",
+      "details": {
+        "sha256": "b45a7901d6bc26a34e321520fe5e2e864b429d286db963fd2708cd067155b270",
+        "counts": {
+          "train": 1861,
+          "val": 399,
+          "test": 399
+        },
+        "class_to_idx": {
+          "Brown_Leaf_Spot_Mycosphaerella_tassiana": 0,
+          "Healthy_Leaves_Date_Palm": 1,
+          "White_Cochineal_Parlatoria_blanchardi": 2
+        }
+      }
+    },
+    {
+      "severity": "WARNING",
+      "check": "dataset_dir",
+      "message": "Image dataset directory was not found; image-level error examples will be unavailable",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\data",
+      "details": {}
+    },
+    {
+      "severity": "INFO",
+      "check": "labels",
+      "message": "Validation labels loaded and matched to split",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\metrics\\val_labels.npy",
+      "details": {
+        "n_samples": 399
+      }
+    },
+    {
+      "severity": "INFO",
+      "check": "prediction_loaded",
+      "message": "Prediction input loaded for svm_lbp",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\metrics\\ensemble_inputs\\E2_SVM_val_predictions.csv",
+      "details": {
+        "alignment_method": "positional_true_label_validated",
+        "has_probabilities": false,
+        "n_samples": 399
+      }
+    },
+    {
+      "severity": "INFO",
+      "check": "prediction_loaded",
+      "message": "Prediction input loaded for resnet50",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\metrics\\ensemble_inputs\\resnet50_val_predictions.csv",
+      "details": {
+        "alignment_method": "positional_true_label_validated",
+        "has_probabilities": false,
+        "n_samples": 399
+      }
+    },
+    {
+      "severity": "INFO",
+      "check": "prediction_loaded",
+      "message": "Prediction input loaded for simclr",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\metrics\\ensemble_inputs\\simclr_optimized_val_predictions.csv",
+      "details": {
+        "alignment_method": "positional_true_label_validated",
+        "has_probabilities": false,
+        "n_samples": 399
+      }
+    },
+    {
+      "severity": "INFO",
+      "check": "feature_loaded",
+      "message": "Feature input loaded for simclr",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\metrics\\ensemble_inputs\\simclr_optimized_val_features.npy",
+      "details": {
+        "shape": [
+          399,
+          2048
+        ],
+        "alignment_method": "positional_unverified"
+      }
+    },
+    {
+      "severity": "WARNING",
+      "check": "feature_alignment",
+      "message": "simclr: positional feature alignment is unverified; no sample IDs were present",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\metrics\\ensemble_inputs\\simclr_optimized_val_features.npy",
+      "details": {}
+    },
+    {
+      "severity": "INFO",
+      "check": "feature_loaded",
+      "message": "Feature input loaded for resnet50",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\metrics\\ensemble_inputs\\resnet50_val_features.npy",
+      "details": {
+        "shape": [
+          399,
+          2048
+        ],
+        "alignment_method": "positional_unverified"
+      }
+    },
+    {
+      "severity": "WARNING",
+      "check": "feature_alignment",
+      "message": "resnet50: positional feature alignment is unverified; no sample IDs were present",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\metrics\\ensemble_inputs\\resnet50_val_features.npy",
+      "details": {}
+    },
+    {
+      "severity": "INFO",
+      "check": "feature_loaded",
+      "message": "Feature input loaded for svm_lbp",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\checkpoints\\features_hog_lbp.npz",
+      "details": {
+        "shape": [
+          399,
+          8110
+        ],
+        "alignment_method": "positional_unverified"
+      }
+    },
+    {
+      "severity": "WARNING",
+      "check": "feature_alignment",
+      "message": "svm_lbp: positional feature alignment is unverified; no sample IDs were present",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\checkpoints\\features_hog_lbp.npz",
+      "details": {}
+    },
+    {
+      "severity": "INFO",
+      "check": "stacking_oof_loaded",
+      "message": "OOF stacking input loaded for svm_lbp",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\metrics\\ensemble_inputs\\E2_SVM_train_oof_predictions.csv",
+      "details": {
+        "n_samples": 1861,
+        "has_probabilities": false
+      }
+    },
+    {
+      "severity": "INFO",
+      "check": "stacking_oof_loaded",
+      "message": "OOF stacking input loaded for resnet50",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\metrics\\ensemble_inputs\\resnet50_train_oof_predictions.csv",
+      "details": {
+        "n_samples": 1861,
+        "has_probabilities": false
+      }
+    },
+    {
+      "severity": "INFO",
+      "check": "stacking_oof_loaded",
+      "message": "OOF stacking input loaded for simclr",
+      "source": "C:\\Users\\dell\\DatePalm-Recognition-Research\\results\\metrics\\ensemble_inputs\\simclr_train_oof_predictions.csv",
+      "details": {
+        "n_samples": 1861,
+        "has_probabilities": false
+      }
+    }
+  ]
+}

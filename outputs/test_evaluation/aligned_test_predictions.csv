@@ -1,0 +1,400 @@
+sample_id,true_label,svm_lbp__prediction,resnet50__prediction,simclr__prediction
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (73).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (684).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (947).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (606).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (242).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (160).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (260).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (474).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (556).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (541).jpg,0,0,1,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (414).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (635).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (793).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (42).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (485).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (402).jpg,2,1,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (538).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (794).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (525).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (314).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (750).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (180).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (278).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (253).jpeg,1,2,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (188).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (9).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (292).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (1).jpeg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (447).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (547).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (51).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (283).jpeg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (152).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (427).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (104).jpg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (125).jpeg,2,1,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (47).jpg,0,2,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (29).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (250).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (570).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (206).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (246).jpeg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (102).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (156).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (175).jpg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (481).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (42).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (177).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (400).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (108).jpeg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (466).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (534).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (1).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (146).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (105).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (408).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (752).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (522).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (96).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (696).jpg,0,2,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (528).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (304).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (680).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (634).jpeg,1,2,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (316).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (9).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (218).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (142).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (170).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (243).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (107).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (343).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (681).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (241).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (49).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (659).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (137).jpeg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (567).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (279).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (162).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (482).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (474).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (448).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (679).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (283).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (526).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (438).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (418).jpg,2,1,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (134).jpeg,1,0,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (7).jpg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (153).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (45).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (145).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (501).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (227).jpeg,2,1,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (11).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (620).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (371).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (61).jpg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (159).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (116).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (395).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (221).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (79).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (899).jpg,0,1,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (539).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (639).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (162).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (118).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (651).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (446).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (381).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (103).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (389).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (730).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (87).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (194).jpeg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (282).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (59).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (36).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (711).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (247).jpeg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (932).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (401).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (508).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (729).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (458).jpeg,1,1,2,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (755).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (85).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (175).jpeg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (223).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (95).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (883).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (214).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (552).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (31).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (139).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (357).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (439).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (599).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (676).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (250).jpeg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (607).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (45).jpg,1,2,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (608).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (519).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (664).jpg,2,0,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (772).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (355).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (546).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (245).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (1).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (60).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (194).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (177).jpg,1,2,1,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (558).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (218).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (578).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (154).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (847).jpg,0,2,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (832).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (324).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (24).jpg,2,0,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (179).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (564).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (507).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (206).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (189).jpeg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (375).jpg,0,2,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (212).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (140).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (96).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (38).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (245).jpeg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (197).jpeg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (72).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (405).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (200).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (234).jpg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (152).jpg,2,0,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (694).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (198).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (349).jpeg,1,2,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (129).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (936).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (395).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (315).jpeg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (165).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (568).jpeg,1,0,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (835).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (25).jpg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (46).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (215).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (116).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (604).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (170).jpeg,1,0,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (508).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (245).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (273).jpg,2,1,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (441).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (49).jpg,1,2,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (36).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (631).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (346).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (238).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (704).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (306).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (122).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (618).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (114).jpeg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (202).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (438).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (84).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (400).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (201).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (110).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (402).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (540).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (453).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (797).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (810).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (83).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (190).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (34).jpg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (234).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (266).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (489).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (218).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (672).jpeg,1,2,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (280).jpeg,2,0,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (228).jpeg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (147).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (231).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (518).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (211).jpeg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (230).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (235).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (269).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (282).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (584).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (268).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (363).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (34).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (209).jpeg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (44).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (510).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (178).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (237).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (295).jpeg,1,0,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (94).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (173).jpeg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (504).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (247).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (110).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (362).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (298).jpeg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (141).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (602).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (15).jpg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (151).jpg,2,1,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (203).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (497).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (48).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (500).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (556).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (219).jpeg,1,2,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (406).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (746).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (134).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (585).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (197).jpg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (275).jpeg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (393).jpg,2,1,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (525).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (603).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (444).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (345).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (441).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (221).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (69).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (109).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (54).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (558).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (838).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (278).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (17).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (604).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (208).jpeg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (150).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (340).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (56).jpg,2,1,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (323).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (682).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (771).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (249).jpeg,1,2,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (461).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (188).jpg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (73).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (27).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (873).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (178).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (276).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (8).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (594).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (802).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (714).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (513).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (127).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (93).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (162).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (261).jpeg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (1).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (341).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (96).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (699).jpeg,1,2,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (503).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (57).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (823).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (527).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (241).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (171).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (607).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (394).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (439).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (887).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (523).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (402).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (176).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (514).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (5).jpg,2,0,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (223).jpeg,1,2,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (26).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (80).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (383).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (56).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (215).jpg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (531).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (567).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (561).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (511).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (311).jpeg,2,2,2,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (690).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (144).jpeg,2,1,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (294).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (233).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (117).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (516).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (61).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (193).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (110).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (253).jpeg,2,1,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (100).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (93).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (27).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (64).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (508).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (705).jpg,0,2,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (855).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (449).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (260).jpg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (246).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (218).jpeg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (432).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (480).jpg,2,1,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (486).jpg,2,0,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (606).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (129).jpeg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (574).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (409).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (589).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (236).jpeg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (189).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (798).jpg,0,0,0,0
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (52).jpg,2,2,2,2
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (14).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (728).jpg,0,0,0,0
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (786).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (174).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (850).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (164).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (55).jpg,2,2,2,2
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (180).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (592).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (159).jpeg,1,2,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (716).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (232).jpg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (51).jpg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (605).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (246).jpg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (290).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (28).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (459).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (161).jpeg,1,1,1,1
+Brown_Leaf_Spot_Mycosphaerella_tassiana/Brown leaf Spot caused by Mycosphaerella tassiana (de not ) (791).jpg,0,0,0,0
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (460).jpeg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (109).jpg,1,1,1,1
+Healthy_Leaves_Date_Palm/Healthy Leaves Date Palm (389).jpeg,1,1,1,1
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (104).jpg,2,2,2,2
+White_Cochineal_Parlatoria_blanchardi/White Cochineal (P. blanchardi)  (635).jpg,2,2,2,2
