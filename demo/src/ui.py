@@ -100,6 +100,8 @@ def page_setup(title: str, subtitle: str | None = None, hero: bool = False) -> N
 
 
 def hero_banner(stats: dict[str, str] | None = None) -> None:
+    import base64
+
     stats_html = ""
     if stats:
         stats_html = '<div class="hero-stats">' + "".join(
@@ -107,11 +109,28 @@ def hero_banner(stats: dict[str, str] | None = None) -> None:
             f'<div class="lbl">{k}</div></div>'
             for k, v in stats.items()
         ) + "</div>"
+
+    img_html = ""
+    hero_img = ASSETS_DIR / "hero_leaf.jpg"
+    if hero_img.is_file():
+        b64 = base64.b64encode(hero_img.read_bytes()).decode("ascii")
+        img_html = (
+            '<figure class="hero-fig">'
+            f'<img src="data:image/jpeg;base64,{b64}" alt="dataset sample">'
+            f'<figcaption>{i18n.t("home.hero_img")}</figcaption>'
+            '</figure>'
+        )
+
     st.markdown(
-        '<div class="dpr-hero"><h1>DatePalm AI</h1>'
+        '<div class="dpr-hero">'
+        '<div class="hero-text">'
+        '<h1>DatePalm AI</h1>'
         f'<p>{i18n.t("app.subtitle")}</p>'
         f'<span class="tag">{i18n.t("home.tag")}</span>'
-        f"{stats_html}</div>",
+        f"{stats_html}"
+        '</div>'
+        f"{img_html}"
+        '</div>',
         unsafe_allow_html=True,
     )
 

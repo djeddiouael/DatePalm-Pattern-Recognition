@@ -77,6 +77,10 @@ STR = {
         "ar": "التعرف الذكي على أمراض أوراق النخيل",
     },
     "home.tag": {"en": "Academic Research Prototype", "ar": "نموذج بحثي أكاديمي"},
+    "home.hero_img": {
+        "en": "Real dataset sample — Healthy leaf (Biskra dataset)",
+        "ar": "عينة حقيقية من Dataset — ورقة سليمة (مجموعة بسكرة)",
+    },
     "home.stat_classes": {"en": "Supported classes", "ar": "الأصناف المدعومة"},
     "home.stat_models": {"en": "Verified models", "ar": "النماذج المتحقق منها"},
     "home.stat_acc": {"en": "Best test accuracy", "ar": "أفضل دقة في الاختبار"},

@@ -35,6 +35,7 @@ FR = {
     "home.h1": "DatePalm AI",
     "home.subtitle": "Reconnaissance intelligente des maladies des feuilles de palmier",
     "home.tag": "Prototype de recherche académique",
+    "home.hero_img": "Échantillon réel du dataset — feuille saine (dataset de Biskra)",
     "home.stat_classes": "Classes supportées",
     "home.stat_models": "Modèles vérifiés",
     "home.stat_acc": "Meilleure précision test",
