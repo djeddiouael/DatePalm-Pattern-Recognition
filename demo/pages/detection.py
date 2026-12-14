@@ -224,9 +224,36 @@ if st.button(i18n.t("detection.analyze"), type="primary", disabled=not can_analy
                     st.caption(i18n.t("detection.after_gate"))
                     st.page_link("pages/analyze.py", label=i18n.t("detection.compare_link"))
     else:
-        st.error(
-            f"{status[selected]['display']} — "
-            + i18n.t("detection.not_enabled")
-        )
+        # Deep models: dataset matching stays informational; no SVM gate.
+        match = None
+        try:
+            didx = st.cache_resource(dataset_match.DatasetIndex)()
+            match = didx.match(file_bytes)
+        except dataset_match.DatasetIndexUnavailableError:
+            match = {"status": "unavailable"}
+        except Exception:
+            match = None
+
+        with st.spinner(i18n.t("detection.running_deep", model=status[selected]["display"])):
+            try:
+                res = inference.predict_deep(selected, file_bytes, uploaded.name)
+            except Exception as exc:
+                st.error(i18n.t("detection.analysis_failed", exc=exc))
+                res = None
+
+        if res is not None:
+            activity.record("ACCEPTED", res)
+            history.record(
+                filename=uploaded.name,
+                model=status[selected]["display"],
+                gate_status="ACCEPTED",
+                prediction=i18n.class_name(res["class_idx"]),
+                class_idx=res["class_idx"],
+                latency_ms=res["inference_time_ms"],
+                match=match,
+                reasons=[],
+            )
+            ui.render_match(match)
+            ui.render_result(res)
 
 ui.disclaimer()

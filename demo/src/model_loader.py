@@ -52,10 +52,21 @@ def load_svm_lbp(path: Path | str = SVM_LBP_PATH):
     return joblib.load(path)
 
 
+def _deep_ready() -> bool:
+    """True when torch/torchvision are importable (deep inference possible)."""
+    try:
+        import torch  # noqa: F401
+        import torchvision  # noqa: F401
+        return True
+    except ImportError:
+        return False
+
+
 def model_status() -> dict[str, dict[str, Any]]:
     """Report which models are usable. `verified` means inference code for
     that model has been implemented AND its checkpoint exists."""
-    verified = {"svm_lbp"}  # only model with verified inference implementation
+    verified = {"svm_lbp", "resnet50", "simclr"}
+    deep_ok = _deep_ready()
     return {
         "svm_lbp": {
             "available": SVM_LBP_PATH.is_file() and "svm_lbp" in verified,
@@ -65,14 +76,16 @@ def model_status() -> dict[str, dict[str, Any]]:
             "supports_probabilities": False,
         },
         "resnet50": {
-            "available": RESNET50_PATH.is_file() and "resnet50" in verified,
+            "available": (RESNET50_PATH.is_file() and deep_ok
+                          and "resnet50" in verified),
             "checkpoint_present": RESNET50_PATH.is_file(),
             "display": "ResNet50",
             "architecture": "ResNet50 (torchvision) fine-tuned, 3-class head",
             "supports_probabilities": True,
         },
         "simclr": {
-            "available": SIMCLR_PATH.is_file() and "simclr" in verified,
+            "available": (SIMCLR_PATH.is_file() and deep_ok
+                          and "simclr" in verified),
             "checkpoint_present": SIMCLR_PATH.is_file(),
             "display": "SimCLR",
             "architecture": "ResNet50 encoder (2048-d) + Linear(2048→3)",

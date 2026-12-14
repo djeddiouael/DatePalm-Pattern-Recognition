@@ -147,6 +147,10 @@ STR = {
         "en": "inference is not yet enabled (checkpoint/class-mapping verification pending).",
         "ar": "الاستدلال غير مفعّل بعد (في انتظار التحقق من الـ checkpoint وتطابق الأصناف).",
     },
+    "detection.running_deep": {
+        "en": "Running {model} inference…",
+        "ar": "جارٍ تشغيل استدلال {model}…",
+    },
     "detection.model_missing": {
         "en": "Model artifact not found. Copy E2_SVM.joblib into demo/models/.",
         "ar": "ملف النموذج غير موجود. انسخ E2_SVM.joblib إلى demo/models/.",
@@ -596,10 +600,10 @@ STR = {
         "en": "Not available (SVC probability=False)",
         "ar": "غير متوفرة (SVC probability=False)",
     },
-    "tech.deep_title": {"en": "Deep models (pending checkpoints)", "ar": "النماذج العميقة (في انتظار الـ checkpoints)"},
+    "tech.deep_title": {"en": "Deep models", "ar": "النماذج العميقة"},
     "tech.deep_body": {
-        "en": "ResNet50 and SimCLR checkpoints are stored outside this repository (Google Drive / Kaggle `results/models/`). Their inference code paths are prepared but disabled until the `.pth` files are verified and the SimCLR class-index mapping is confirmed against the official split.",
-        "ar": "نقاط ResNet50 وSimCLR محفوظة خارج هذا المستودع (Google Drive / Kaggle). مسارات الاستدلال جاهزة لكنها معطلة حتى يتم التحقق من ملفات .pth وتأكيد تطابق فهارس أصناف SimCLR مع التقسيم الرسمي.",
+        "en": "ResNet50 (supervised fine-tuned) and SimCLR (encoder + linear head) checkpoints ship in demo/models/. Inference runs live with ImageNet normalization (Resize 256 → CenterCrop 224) and returns real softmax probabilities. The abstention gate remains SVM-specific.",
+        "ar": "نقطتا ResNet50 (مُحسَّن بإشراف) وSimCLR (مُرمِّز + رأس خطي) مضمّنتان في demo/models/. الاستدلال يعمل مباشرة بتطبيع ImageNet (Resize 256 ← CenterCrop 224) ويُرجع احتمالات softmax حقيقية. بوابة الامتناع خاصة بـ SVM فقط.",
     },
     "tech.classmap_title": {"en": "Class mapping (official)", "ar": "تطابق الأصناف (رسمي)"},
     "tech.idx": {"en": "idx {i}", "ar": "idx {i}"},
@@ -826,8 +830,8 @@ STR = {
     "mon.embeddings": {"en": "Feature embeddings", "ar": "تضمينات الخصائص"},
     "mon.emb_count": {"en": "{n}/3 models analyzed", "ar": "تم تحليل {n}/3 نماذج"},
     "mon.alert_missing_ckpt": {
-        "en": "Deep model checkpoints (.pth) are not in the repository — ResNet50 and SimCLR inference is disabled.",
-        "ar": "checkpoints النماذج العميقة (.pth) غير موجودة في المستودع — استدلال ResNet50 وSimCLR معطّل.",
+        "en": "A model checkpoint is missing from demo/models/ — that model's live inference is disabled.",
+        "ar": "إحدى نقاط التحقق مفقودة من demo/models/ — استدلال ذلك النموذج المباشر معطّل.",
     },
     "mon.alert_missing_calib": {
         "en": "Abstention calibration artifact missing — run demo/tools/build_calibration.py.",
@@ -951,8 +955,8 @@ STR = {
     },
     "transp.models_title": {"en": "4. Models & checkpoints", "ar": "4. النماذج ونقاط التحقق"},
     "transp.models_body": {
-        "en": "SVM + LBP/HOG (8,260-dim handcrafted features, RBF C=10) is the only model with a runnable checkpoint in this repository. ResNet50 and SimCLR metrics come from training outputs; their .pth checkpoints are NOT in this repo, so live inference for them is disabled — displayed results are historical, not reproducible here.",
-        "ar": "SVM + LBP/HOG (خصائص مُهندَسة 8,260 بُعدًا، RBF C=10) هو النموذج الوحيد الذي له نقطة تحقق قابلة للتشغيل في هذا المستودع. مقاييس ResNet50 وSimCLR تأتي من مخرجات التدريب؛ ملفات .pth غير موجودة هنا لذا التنبؤ المباشر معطّل — النتائج المعروضة تاريخية وغير قابلة لإعادة الإنتاج هنا.",
+        "en": "All three models ship runnable checkpoints: SVM + LBP/HOG (8,260-dim handcrafted features, RBF C=10) plus ResNet50 and SimCLR (ResNet50 encoder, 2048-d → 3 classes) fine-tuned on the official split. Deep models return real softmax probabilities; the abstention gate remains SVM-specific.",
+        "ar": "النماذج الثلاثة تتضمن نقاط تحقق قابلة للتشغيل: SVM + LBP/HOG (خصائص مُهندَسة 8,260 بُعدًا، RBF C=10) إضافة إلى ResNet50 وSimCLR (مُرمِّز ResNet50، 2048 بُعدًا ← 3 أصناف) مُحسَّنان على التقسيم الرسمي. النماذج العميقة تُرجع احتمالات softmax حقيقية؛ بوابة الامتناع خاصة بـ SVM.",
     },
     "transp.preproc_title": {"en": "5. Preprocessing & features", "ar": "5. المعالجة المسبقة والخصائص"},
     "transp.preproc_body": {
@@ -961,8 +965,8 @@ STR = {
     },
     "transp.ensemble_title": {"en": "6. Ensembles", "ar": "6. التجميعات"},
     "transp.ensemble_body": {
-        "en": "Hard Voting (majority of 3 base models) and Stacking (logistic regression over base predictions) were evaluated offline on the test split. Ensemble results are historical outputs — the base .pth checkpoints needed to reproduce them are absent.",
-        "ar": "التصويت الصلب (أغلبية 3 نماذج أساسية) والتكديس (انحدار لوجستي فوق تنبؤات الأساس) قُيِّما دون اتصال على مجموعة الاختبار. نتائج التجميع مخرجات تاريخية — نقاط .pth اللازمة لإعادة إنتاجها غائبة.",
+        "en": "Hard Voting (majority of 3 base models) and Stacking (logistic regression over base predictions) were evaluated offline on the test split. Base checkpoints (SVM, ResNet50, SimCLR) are in demo/models/, so live inference for all three is available on the Analyse page.",
+        "ar": "التصويت الصلب (أغلبية 3 نماذج أساسية) والتكديس (انحدار لوجستي فوق تنبؤات الأساس) قُيِّما دون اتصال على مجموعة الاختبار. نقاط النماذج الأساسية (SVM، ResNet50، SimCLR) موجودة في demo/models/ لذا الاستدلال المباشر متاح للنماذج الثلاثة في صفحة التحليل.",
     },
     "transp.ood_title": {"en": "7. OOD detection & abstention limits", "ar": "7. حدود كشف OOD والامتناع"},
     "transp.ood_body": {
@@ -971,8 +975,8 @@ STR = {
     },
     "transp.repro_title": {"en": "8. Reproducibility", "ar": "8. إعادة الإنتاج"},
     "transp.repro_body": {
-        "en": "Deterministic: fixed split (seed 42), fixed pipeline, cached artefacts (models/, calibration, dataset index). Not reproducible here: ResNet50/SimCLR inference (missing checkpoints), dataset images (hosted on Google Drive / Mendeley, not in repo). Dataset index SHA-256 recorded in models/dataset_index.npz.",
-        "ar": "حتمي: تقسيم ثابت (بذرة 42)، خط معالجة ثابت، قطع مخزنة مؤقتًا (models/، المعايرة، فهرس dataset). غير قابل لإعادة الإنتاج هنا: استدلال ResNet50/SimCLR (نقاط مفقودة)، صور dataset (مستضافة على Google Drive / Mendeley، ليست في المستودع). بصمة SHA-256 للفهرس مسجلة في models/dataset_index.npz.",
+        "en": "Deterministic: fixed split (seed 42), fixed pipeline, cached artefacts (models/, calibration, dataset index). All three model checkpoints ship in demo/models/ — live inference is reproducible here. Dataset images themselves are hosted on Google Drive / Mendeley, not in the repo. Dataset index SHA-256 recorded in models/dataset_index.npz.",
+        "ar": "حتمي: تقسيم ثابت (بذرة 42)، خط معالجة ثابت، قطع مخزنة مؤقتًا (models/، المعايرة، فهرس dataset). نقاط النماذج الثلاثة موجودة في demo/models/ — الاستدلال المباشر قابل لإعادة الإنتاج هنا. صور dataset نفسها مستضافة على Google Drive / Mendeley وليست في المستودع. بصمة SHA-256 للفهرس مسجلة في models/dataset_index.npz.",
     },
     "transp.facts_title": {"en": "Verified vs assumed vs unavailable", "ar": "مُتحقق مقابل مفترض مقابل غير متاح"},
     "transp.facts_verified": {"en": "Verified", "ar": "مُتحقق"},

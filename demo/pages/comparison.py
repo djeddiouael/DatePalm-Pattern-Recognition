@@ -91,7 +91,20 @@ if st.button(i18n.t("comparison.compare"), type="primary", disabled=not can_run,
                 if res is not None:
                     results.append(res)
             else:
-                errors.append(f"{status[key]['display']}: {i18n.t('comparison.not_enabled')}")
+                res = inference.predict_deep(key, file_bytes, uploaded.name)
+                activity.record("ACCEPTED", res)
+                history.record(
+                    filename=uploaded.name,
+                    model=status[key]["display"],
+                    gate_status="ACCEPTED",
+                    prediction=i18n.class_name(res["class_idx"]),
+                    class_idx=res["class_idx"],
+                    latency_ms=res["inference_time_ms"],
+                    match=None,
+                    reasons=[],
+                    source="comparison",
+                )
+                results.append(res)
         except Exception as exc:
             errors.append(f"{status[key]['display']}: {exc}")
     progress.progress(100, text="Done")

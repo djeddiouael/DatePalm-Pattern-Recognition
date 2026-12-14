@@ -77,3 +77,10 @@ def analyze_svm_lbp(model, gate, image_bytes: bytes, filename: str = "") -> dict
         probabilities=None,
     )
     return out
+
+
+def predict_deep(model_key: str, image_bytes: bytes, filename: str = "") -> dict[str, Any]:
+    """Deep-model inference (ResNet50 / SimCLR) with real softmax
+    probabilities. No abstention gate — that calibration is SVM-specific."""
+    from . import deep_models  # lazy: torch import is heavy
+    return deep_models.predict(model_key, image_bytes, filename)

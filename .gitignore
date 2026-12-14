@@ -22,6 +22,8 @@ data/splits/*
 *.ckpt
 results/models/
 results/checkpoints/
+# …except the demo inference checkpoints shipped for the live app
+!demo/models/*.pth
 
 # Experiment outputs
 # results/metrics/*.csv
