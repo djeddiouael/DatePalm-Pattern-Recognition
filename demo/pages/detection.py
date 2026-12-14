@@ -39,6 +39,8 @@ st.markdown("---")
 
 left, right = st.columns([3, 2], gap="large")
 
+pipe_data = None
+
 with left:
     st.markdown('<div class="dpr-upload">', unsafe_allow_html=True)
     uploaded = st.file_uploader(
@@ -56,61 +58,36 @@ with left:
         else:
             try:
                 st.image(uploaded, use_container_width=True)
-                _img = image_utils.decode_image(uploaded.getvalue())
+                img = image_utils.decode_image(uploaded.getvalue())
                 st.markdown(
                     f'<div class="dpr-img-meta">'
-                    f'{i18n.t("detection.img_info", w=_img.size[0], h=_img.size[1], fmt=_img.format or uploaded.name.rsplit(".", 1)[-1].upper())}'
+                    f'{i18n.t("detection.img_info", w=img.size[0], h=img.size[1], fmt=img.format or uploaded.name.rsplit(".", 1)[-1].upper())}'
                     f'</div>',
                     unsafe_allow_html=True,
                 )
 
-                with st.expander(i18n.t("detection.expander")):
-                    st.caption(i18n.t("detection.exp_caption"))
-                    img = image_utils.decode_image(uploaded.getvalue())
-                    gray = preprocessing.preprocess_image(img)
-                    lbp_map = local_binary_pattern(
-                        gray, P=preprocessing.LBP_P, R=preprocessing.LBP_R,
-                        method=preprocessing.LBP_METHOD)
-                    _, hog_img = hog_fn(gray, **{**preprocessing.HOG_PARAMS,
-                                                 "visualize": True})
-                    fig, axes = plt.subplots(1, 4, figsize=(15, 3.4))
-                    axis_labels = i18n.t("detection.axes")
-                    axes[0].imshow(img); axes[0].set_title(axis_labels[0], fontsize=10)
-                    axes[1].imshow(gray, cmap="gray"); axes[1].set_title(axis_labels[1], fontsize=10)
-                    axes[2].imshow(lbp_map, cmap="inferno")
-                    gh, gw = preprocessing.E2_GRID
-                    for gx in range(1, gw):
-                        axes[2].axvline(gx * gray.shape[1] / gw, color="cyan", lw=0.8)
-                    for gy in range(1, gh):
-                        axes[2].axhline(gy * gray.shape[0] / gh, color="cyan", lw=0.8)
-                    axes[2].set_title(axis_labels[2] + " · 4×4", fontsize=10)
-                    axes[3].imshow(hog_img, cmap="gray"); axes[3].set_title(axis_labels[3], fontsize=10)
-                    for ax in axes:
-                        ax.axis("off")
-                    plt.tight_layout()
-                    st.pyplot(fig)
-
-                    steps = [
-                        (i18n.t("pipe.step.exif"), i18n.t("pipe.p.exif")),
-                        (i18n.t("pipe.step.gray"), i18n.t("pipe.p.gray")),
-                        (i18n.t("pipe.step.resize"), i18n.t("pipe.p.resize")),
-                        (i18n.t("pipe.step.hog"), i18n.t("pipe.p.hog")),
-                        (i18n.t("pipe.step.lbp"), i18n.t("pipe.p.lbp")),
-                        (i18n.t("pipe.step.scaler"), i18n.t("pipe.p.scaler")),
-                    ]
-                    st.markdown(f"**{i18n.t('pipe.steps_title')}**")
-                    st.dataframe(
-                        [{i18n.t("pipe.step"): s, i18n.t("pipe.params"): p}
-                         for s, p in steps],
-                        use_container_width=True, hide_index=True,
-                    )
-                    st.caption(
-                        i18n.t("detection.feat_dims",
-                               hog=8100,
-                               lbp=preprocessing.E2_GRID[0] * preprocessing.E2_GRID[1] * preprocessing.E2_N_BINS,
-                               total=preprocessing.N_FEATURES)
-                        + " — " + i18n.t("pipe.output")
-                    )
+                gray = preprocessing.preprocess_image(img)
+                lbp_map = local_binary_pattern(
+                    gray, P=preprocessing.LBP_P, R=preprocessing.LBP_R,
+                    method=preprocessing.LBP_METHOD)
+                _, hog_img = hog_fn(gray, **{**preprocessing.HOG_PARAMS,
+                                             "visualize": True})
+                fig, axes = plt.subplots(1, 4, figsize=(12, 3.0))
+                axis_labels = i18n.t("detection.axes")
+                axes[0].imshow(img); axes[0].set_title(axis_labels[0], fontsize=10)
+                axes[1].imshow(gray, cmap="gray"); axes[1].set_title(axis_labels[1], fontsize=10)
+                axes[2].imshow(lbp_map, cmap="inferno")
+                gh, gw = preprocessing.E2_GRID
+                for gx in range(1, gw):
+                    axes[2].axvline(gx * gray.shape[1] / gw, color="cyan", lw=0.8)
+                for gy in range(1, gh):
+                    axes[2].axhline(gy * gray.shape[0] / gh, color="cyan", lw=0.8)
+                axes[2].set_title(axis_labels[2] + " · 4×4", fontsize=10)
+                axes[3].imshow(hog_img, cmap="gray"); axes[3].set_title(axis_labels[3], fontsize=10)
+                for ax in axes:
+                    ax.axis("off")
+                plt.tight_layout()
+                pipe_data = fig
             except image_utils.InvalidImageError as exc:
                 st.error(i18n.t("detection.invalid_image", exc=str(exc)))
             except Exception as exc:
@@ -150,6 +127,39 @@ with right:
         f'</div></div>',
         unsafe_allow_html=True,
     )
+
+# ---------------------------------------------------------------------------
+# Preprocessing visualization — full width, shown automatically on upload
+# ---------------------------------------------------------------------------
+
+if pipe_data is not None:
+    st.markdown(f"### {i18n.t('detection.expander')}")
+    st.caption(i18n.t("detection.exp_caption"))
+    pl, pr = st.columns([3, 2], gap="large")
+    with pl:
+        st.pyplot(pipe_data)
+        st.caption(
+            i18n.t("detection.feat_dims",
+                   hog=8100,
+                   lbp=preprocessing.E2_GRID[0] * preprocessing.E2_GRID[1] * preprocessing.E2_N_BINS,
+                   total=preprocessing.N_FEATURES)
+            + " — " + i18n.t("pipe.output")
+        )
+    with pr:
+        steps = [
+            (i18n.t("pipe.step.exif"), i18n.t("pipe.p.exif")),
+            (i18n.t("pipe.step.gray"), i18n.t("pipe.p.gray")),
+            (i18n.t("pipe.step.resize"), i18n.t("pipe.p.resize")),
+            (i18n.t("pipe.step.hog"), i18n.t("pipe.p.hog")),
+            (i18n.t("pipe.step.lbp"), i18n.t("pipe.p.lbp")),
+            (i18n.t("pipe.step.scaler"), i18n.t("pipe.p.scaler")),
+        ]
+        st.markdown(f"**{i18n.t('pipe.steps_title')}**")
+        st.dataframe(
+            [{i18n.t("pipe.step"): s, i18n.t("pipe.params"): p}
+             for s, p in steps],
+            use_container_width=True, hide_index=True,
+        )
 
 # ---------------------------------------------------------------------------
 # Analysis
