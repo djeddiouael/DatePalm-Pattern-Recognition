@@ -24,9 +24,7 @@ PAGES_DIR = DEMO_DIR / "pages"
 pg = st.navigation(
     [
         st.Page(PAGES_DIR / "home.py", title=i18n.t("nav.home"), icon=":material/home:", default=True),
-        st.Page(PAGES_DIR / "detection.py", title=i18n.t("nav.detection"), icon=":material/search:"),
-        st.Page(PAGES_DIR / "batch.py", title=i18n.t("nav.batch"), icon=":material/batch_prediction:"),
-        st.Page(PAGES_DIR / "comparison.py", title=i18n.t("nav.comparison"), icon=":material/compare_arrows:"),
+        st.Page(PAGES_DIR / "analyze.py", title=i18n.t("nav.analyze"), icon=":material/image_search:"),
         st.Page(PAGES_DIR / "dataset.py", title=i18n.t("nav.dataset"), icon=":material/dataset:"),
         st.Page(PAGES_DIR / "features.py", title=i18n.t("nav.features"), icon=":material/biotech:"),
         st.Page(PAGES_DIR / "performance.py", title=i18n.t("nav.performance"), icon=":material/bar_chart:"),

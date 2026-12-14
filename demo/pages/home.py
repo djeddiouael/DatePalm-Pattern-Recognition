@@ -197,7 +197,7 @@ monitor()
 st.markdown("---")
 col_btn, col_note = st.columns([1, 2])
 with col_btn:
-    st.page_link("pages/detection.py", label=i18n.t("home.cta"))
+    st.page_link("pages/analyze.py", label=i18n.t("home.cta"))
 with col_note:
     st.caption(i18n.t("home.cta_note"))
 

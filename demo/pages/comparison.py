@@ -143,6 +143,6 @@ if st.button(i18n.t("comparison.compare"), type="primary", disabled=not can_run,
             ui.render_result(r)
 
 st.markdown("---")
-st.page_link("pages/detection.py", label=i18n.t("comparison.back"))
+st.page_link("pages/analyze.py", label=i18n.t("comparison.back"))
 
 ui.disclaimer()

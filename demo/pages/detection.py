@@ -212,7 +212,7 @@ if st.button(i18n.t("detection.analyze"), type="primary", disabled=not can_analy
                 if res is not None:
                     ui.render_result(analysis["result"])
                     st.caption(i18n.t("detection.after_gate"))
-                    st.page_link("pages/comparison.py", label=i18n.t("detection.compare_link"))
+                    st.page_link("pages/analyze.py", label=i18n.t("detection.compare_link"))
     else:
         st.error(
             f"{status[selected]['display']} — "
