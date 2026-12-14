@@ -94,9 +94,13 @@ def page_setup(title: str, subtitle: str | None = None, hero: bool = False) -> N
             unsafe_allow_html=True,
         )
     else:
-        st.markdown(f"### {title}")
-        if subtitle:
-            st.caption(subtitle)
+        st.markdown(
+            f'<div class="dpr-pagehead">'
+            f'<h1>{title}</h1>'
+            + (f'<p>{subtitle}</p>' if subtitle else "")
+            + "</div>",
+            unsafe_allow_html=True,
+        )
 
 
 def hero_banner(stats: dict[str, str] | None = None) -> None:

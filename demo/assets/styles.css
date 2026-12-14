@@ -457,3 +457,121 @@ html.dark .stPageLink, html.dark [data-testid="stPageLink"] { color: #7dd3a8; }
 html.dark [data-testid="stPlotlyChart"] {
     background: #ffffff; border-radius: 12px; padding: .4rem;
 }
+
+/* ============================================================
+   Global polish — consistent professional chrome on every page
+   ============================================================ */
+
+/* Page header block (replaces bare ### title) */
+.dpr-pagehead {
+    border-inline-start: 5px solid #16a34a;
+    padding: .15rem 0 .15rem 1rem;
+    margin: .4rem 0 1.3rem 0;
+}
+.dpr-pagehead h1 {
+    font-size: 1.55rem; font-weight: 800; letter-spacing: -.4px;
+    color: #111827; margin: 0; line-height: 1.2;
+}
+.dpr-pagehead p {
+    color: #6b7280; font-size: .92rem; margin: .35rem 0 0 0;
+}
+html.dark .dpr-pagehead { border-color: #22c55e; }
+html.dark .dpr-pagehead h1 { color: #e6edf5; }
+html.dark .dpr-pagehead p { color: #8fa3bd; }
+
+/* Section titles get a subtle underline accent */
+.dpr-section-title {
+    padding-bottom: .45rem;
+    border-bottom: 2px solid #ecfdf5;
+}
+html.dark .dpr-section-title { border-bottom-color: #1f2c3d; }
+
+/* ---- Tables (st.dataframe / st.table) ---- */
+[data-testid="stDataFrame"], [data-testid="stTable"] {
+    border: 1px solid #e6e9ee !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+}
+[data-testid="stDataFrame"] [data-testid="stDataFrameResizable"],
+[data-testid="stDataFrame"] div[role="grid"] {
+    font-size: .85rem;
+}
+html.dark [data-testid="stDataFrame"],
+html.dark [data-testid="stTable"] {
+    border-color: #243447 !important;
+}
+
+/* ---- Primary buttons: brand green ---- */
+.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #15803d, #16a34a);
+    border: none; border-radius: 10px;
+    font-weight: 600; letter-spacing: .02em;
+    box-shadow: 0 2px 8px rgba(21, 128, 61, .28);
+    transition: transform .12s ease, box-shadow .12s ease;
+}
+.stButton > button[kind="primary"]:hover {
+    background: linear-gradient(135deg, #166534, #15803d);
+    box-shadow: 0 4px 14px rgba(21, 128, 61, .38);
+    transform: translateY(-1px);
+}
+.stButton > button {
+    border-radius: 10px; font-weight: 500;
+}
+
+/* ---- Secondary widgets polish ---- */
+[data-testid="stExpander"] {
+    border: 1px solid #e6e9ee !important;
+    border-radius: 12px !important;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(15,40,30,.04);
+}
+[data-testid="stExpander"] summary {
+    font-weight: 600; font-size: .92rem;
+}
+[data-testid="stFileUploaderDropzone"] {
+    border-radius: 12px !important;
+}
+[data-testid="stMetric"] {
+    background: #fff; border: 1px solid #e6e9ee;
+    border-radius: 14px; padding: .9rem 1.1rem;
+    box-shadow: 0 1px 3px rgba(15,40,30,.05);
+}
+[data-testid="stMetricLabel"] p { font-size: .78rem !important; color: #6b7280 !important;
+    text-transform: uppercase; letter-spacing: .05em; font-weight: 600 !important; }
+[data-testid="stMetricValue"] { color: #14532d !important; }
+
+/* Captions */
+.stCaption, [data-testid="stCaptionContainer"] p { color: #9ca3af; }
+
+/* Dividers */
+hr, [data-testid="stDecoration"] { border-color: #eef0f2 !important; }
+
+/* Page links (internal buttons) */
+.stPageLink, [data-testid="stPageLink"] {
+    border-radius: 10px; font-weight: 500;
+}
+
+/* Info/success/error alerts: softer, rounded */
+[data-testid="stAlert"] {
+    border-radius: 12px;
+    border-width: 1px;
+}
+
+/* Segmented control (radio used as tabs) */
+[data-testid="stRadio"] > div { gap: .4rem; }
+
+/* Dark-mode companions for the light polish above */
+html.dark [data-testid="stDataFrame"],
+html.dark [data-testid="stTable"] { border-color: #243447 !important; }
+html.dark [data-testid="stExpander"] {
+    background: #131e2c; border-color: #243447 !important;
+}
+html.dark [data-testid="stMetric"] { background: #131e2c; border-color: #243447; }
+html.dark [data-testid="stMetricValue"] { color: #4ade80 !important; }
+html.dark [data-testid="stMetricLabel"] p { color: #8fa3bd !important; }
+html.dark .stCaption, html.dark [data-testid="stCaptionContainer"] p { color: #6b7c92; }
+html.dark hr, html.dark [data-testid="stDecoration"] { border-color: #243447 !important; }
+html.dark [data-testid="stAlert"] { border-radius: 12px; }
+
+/* RTL: keep the pagehead accent on the correct side */
+html[dir="rtl"] .dpr-pagehead, .dpr-pagehead { border-inline-start: 5px solid #16a34a; }
