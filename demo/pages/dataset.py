@@ -153,22 +153,38 @@ st.dataframe(
 st.markdown(f"### {i18n.t('dataset.integrity')}")
 ext = report.get("file_extensions", {})
 corrupt = report.get("corrupted_images", {})
-ci, c2_, c3_ = st.columns(3)
-ci.metric(i18n.t("dataset.formats"), ", ".join(f"{k}: {v:,}" for k, v in ext.items()) or "—")
-c2_.metric(i18n.t("dataset.color_modes"), str(report.get("color_modes", "—")))
+ext_items = " · ".join(f"{k}: {v:,}" for k, v in ext.items()) or "—"
 n_corrupt = corrupt.get("count", 0) if isinstance(corrupt, dict) else corrupt
-c3_.metric(i18n.t("dataset.corrupted"), str(n_corrupt))
+st.markdown(
+    f'<div class="dpr-card" style="padding:1.1rem 1.4rem;">'
+    f'<div class="dpr-kv"><span class="k">{i18n.t("dataset.formats")}</span>'
+    f'<span class="v" style="font-weight:500;font-size:.85rem;">{ext_items}</span></div>'
+    f'<div class="dpr-kv"><span class="k">{i18n.t("dataset.color_modes")}</span>'
+    f'<span class="v">{report.get("color_modes", "—")}</span></div>'
+    f'<div class="dpr-kv"><span class="k">{i18n.t("dataset.corrupted")}</span>'
+    f'<span class="v">{n_corrupt}</span></div>'
+    f'</div>',
+    unsafe_allow_html=True,
+)
 
 # ------------------------------------------------------------- dimensions
 if didx is not None:
     st.markdown(f"### {i18n.t('dataset.dims_title')}")
     dims = didx.dataset_dimensions()
     st.caption(i18n.t("dataset.dims_note", n=dims["n"]))
-    d1, d2, d3, d4 = st.columns(4)
-    d1.metric("Width", f'{dims["width_min"]}–{dims["width_max"]} px (μ {dims["width_mean"]})')
-    d2.metric("Height", f'{dims["height_min"]}–{dims["height_max"]} px (μ {dims["height_mean"]})')
-    d3.metric("Median", f'{dims["width_median"]:.0f}×{dims["height_median"]:.0f}')
-    d4.metric("Indexed", f'{dims["n"]:,}')
+    st.markdown(
+        f'<div class="dpr-card" style="padding:1.1rem 1.4rem;">'
+        f'<div class="dpr-kv"><span class="k">Width</span>'
+        f'<span class="v">{dims["width_min"]}–{dims["width_max"]} px (μ {dims["width_mean"]})</span></div>'
+        f'<div class="dpr-kv"><span class="k">Height</span>'
+        f'<span class="v">{dims["height_min"]}–{dims["height_max"]} px (μ {dims["height_mean"]})</span></div>'
+        f'<div class="dpr-kv"><span class="k">Median</span>'
+        f'<span class="v">{dims["width_median"]:.0f}×{dims["height_median"]:.0f}</span></div>'
+        f'<div class="dpr-kv"><span class="k">Indexed</span>'
+        f'<span class="v">{dims["n"]:,}</span></div>'
+        f'</div>',
+        unsafe_allow_html=True,
+    )
     st.caption(i18n.t("dataset.index_note",
                       n=dims["n"], d=report.get("duplicate_analysis", {}).get("extra_copies", "?"),
                       c=report.get("final_total_images", "?")))

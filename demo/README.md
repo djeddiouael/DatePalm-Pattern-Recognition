@@ -113,8 +113,13 @@ validation gate before the classifier runs:
 | Model | Status | Notes |
 |---|---|---|
 | SVM + LBP (E2) | ✅ Live | `StandardScaler → SVC(RBF, C=10)` on 8,260 HOG+spatial-LBP features. No probabilities (`probability=False`). |
-| ResNet50 | ⛔ Pending | needs `resnet50_finetuned_best.pth` from Drive/Kaggle `results/models/` |
-| SimCLR | ⛔ Pending | needs `simclr_finetuned_best.pth` + class-index verification |
+| ResNet50 | ✅ Live | `resnet50_finetuned_best.pth` (~94 MB, Git LFS). ImageNet normalization, 256→224 crop, real softmax probabilities. |
+| SimCLR | ✅ Live | `simclr_finetuned_best.pth` (~94 MB, Git LFS) — ResNet50 encoder + Linear(2048→3). Real softmax probabilities. |
+
+Deep checkpoints are stored with **Git LFS** (`demo/models/*.pth` in
+`.gitattributes`) — clone with `git lfs install` first. Both models share
+the domain gate (validity + quality + kNN OOD distance) and the perceptual
+dataset match: an `external` image is never classified by any model.
 
 All charts/tables on the research pages use **real exported artifacts**
 (`outputs/`, `results/metrics/`, `data/splits/`). Validation/test prediction
@@ -142,12 +147,18 @@ The app defaults to **French**; switch to English or العربية in the sideb
 
 ### Notes & limitations
 
-- `demo/models/E2_SVM.joblib` (~58 MB) is committed; the whole repo stays
-  well under the ~1 GB Community Cloud limit.
-- CPU-only is sufficient: SVM+LBP inference ≈ 0.3–0.5 s/image.
-- Apps sleep after inactivity; first load is slow.
-- Deep-model pages activate automatically once `.pth` checkpoints are placed
-  in `demo/models/` and inference is wired (see `src/model_loader.py`).
+- `demo/models/` ships all three checkpoints (~250 MB total): `E2_SVM.joblib`
+  as a regular blob, the two `.pth` files via **Git LFS**. Streamlit Cloud
+  supports LFS; the first build installs CPU-only torch (~200 MB) so it is
+  slower than before.
+- CPU-only is sufficient: SVM+LBP ≈ 0.3–0.5 s/image, ResNet50/SimCLR ≈ 1–2 s
+  on CPU after the one-time model load (~10 s).
+- Apps sleep after inactivity; first load is slow (torch import + model
+  weights).
+- `demo/assets/test_cases/` contains ready-made inputs for the jury demo:
+  `in_domain_dataset_sample.jpg` (exact match → classified),
+  `external_nonleaf.jpg` (OOD-rejected), `corrupted_truncated.jpg` and
+  `corrupted_too_small.jpg` (rejected), `not_an_image.jpg` (invalid).
 - `demo/data/history.db` is a local runtime artefact (SQLite); it is not
   required for the app to run.
 
