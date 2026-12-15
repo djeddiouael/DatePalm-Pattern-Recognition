@@ -231,6 +231,7 @@ if st.button(i18n.t("detection.analyze"), type="primary", disabled=not can_analy
                 ui.render_match(match)
                 if res is not None:
                     ui.render_result(analysis["result"])
+                    st.toast(i18n.t("hist.recorded"), icon="✅")
                     st.caption(i18n.t("detection.after_gate"))
                     st.page_link("pages/analyze.py", label=i18n.t("detection.compare_link"))
                 elif external_block:
@@ -275,5 +276,6 @@ if st.button(i18n.t("detection.analyze"), type="primary", disabled=not can_analy
                 reasons=[],
             )
             ui.render_result(res)
+            st.toast(i18n.t("hist.recorded"), icon="✅")
 
 ui.disclaimer()

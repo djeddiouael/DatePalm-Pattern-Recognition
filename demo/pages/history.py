@@ -55,13 +55,37 @@ df = pd.DataFrame([{
                                           r["source"], "hist.src_single")),
     i18n.t("hist.col_reasons"): _reasons_text(r["reasons"]),
 } for r in rows])
+# Row index = database id so selections map directly to deletable rows.
+df.index = pd.Index([r["id"] for r in rows], name="id")
 
-st.dataframe(df, use_container_width=True, hide_index=True, height=480)
-
-st.download_button(
-    i18n.t("common.download_csv"),
-    df.to_csv(index=False).encode("utf-8"),
-    "analysis_history.csv", "text/csv",
+st.caption(i18n.t("hist.select_hint"))
+event = st.dataframe(
+    df, use_container_width=True, hide_index=True, height=420,
+    on_select="rerun", selection_mode="multi-row", key="hist_table",
 )
+selected_ids = list(event.selection.rows) if event and event.selection else []
+# selection.rows gives positional indices -> map back to db ids
+selected_db_ids = [int(df.index[i]) for i in selected_ids]
+
+b1, b2, b3 = st.columns([1, 1, 2])
+with b1:
+    if st.button(i18n.t("hist.delete_selected"), disabled=not selected_db_ids,
+                 type="secondary", use_container_width=True):
+        n = history.delete(selected_db_ids)
+        st.toast(i18n.t("hist.deleted", n=n), icon="🗑️")
+        st.rerun()
+with b2:
+    if st.button(i18n.t("hist.clear_all"), type="secondary",
+                 use_container_width=True):
+        n = history.clear_all()
+        st.toast(i18n.t("hist.cleared", n=n), icon="🧹")
+        st.rerun()
+with b3:
+    st.download_button(
+        i18n.t("common.download_csv"),
+        df.reset_index(drop=True).to_csv(index=False).encode("utf-8"),
+        "analysis_history.csv", "text/csv",
+        use_container_width=True,
+    )
 
 ui.disclaimer()

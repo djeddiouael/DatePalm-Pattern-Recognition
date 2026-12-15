@@ -794,6 +794,28 @@ STR = {
     "hist.src_single": {"en": "single", "ar": "فردي"},
     "hist.src_batch": {"en": "batch", "ar": "دفعي"},
     "hist.src_comparison": {"en": "comparison", "ar": "مقارنة"},
+    "hist.select_hint": {
+        "en": "Select rows to delete them, or clear the whole history.",
+        "ar": "حدّد الصفوف لحذفها أو امسح السجل بالكامل.",
+    },
+    "hist.delete_selected": {"en": "Delete selected", "ar": "احذف المحدد"},
+    "hist.clear_all": {"en": "Clear all history", "ar": "امسح كل السجل"},
+    "hist.deleted": {
+        "en": "{n} entrie(s) supprimée(s).",
+        "ar": "تم حذف {n} إدخال(ات).",
+    },
+    "hist.cleared": {
+        "en": "Historique vidé ({n} entrées supprimées).",
+        "ar": "تم تفريغ السجل ({n} إدخال حُذف).",
+    },
+    "hist.exported": {
+        "en": "Export CSV téléchargé.",
+        "ar": "تم تنزيل تصدير CSV.",
+    },
+    "hist.recorded": {
+        "en": "Analyse enregistrée dans l'historique.",
+        "ar": "تم تسجيل التحليل في السجل.",
+    },
 
     # ------------------------------------------------------------- sidebar
     "side.tagline": {

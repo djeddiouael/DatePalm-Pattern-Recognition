@@ -202,6 +202,7 @@ if st.button(i18n.t("comparison.compare"), type="primary", disabled=not can_run,
 
         for r in results:
             ui.render_result(r)
+        st.toast(i18n.t("hist.recorded"), icon="✅")
 
 st.markdown("---")
 st.page_link("pages/analyze.py", label=i18n.t("comparison.back"))

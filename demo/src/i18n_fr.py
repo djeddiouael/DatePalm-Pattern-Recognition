@@ -511,6 +511,13 @@ FR = {
     "hist.src_single": "unique",
     "hist.src_batch": "lot",
     "hist.src_comparison": "comparaison",
+    "hist.select_hint": "Sélectionnez des lignes à supprimer, ou videz tout l'historique.",
+    "hist.delete_selected": "Supprimer la sélection",
+    "hist.clear_all": "Vider tout l'historique",
+    "hist.deleted": "{n} entrée(s) supprimée(s).",
+    "hist.cleared": "Historique vidé ({n} entrées supprimées).",
+    "hist.exported": "Export CSV téléchargé.",
+    "hist.recorded": "Analyse enregistrée dans l'historique.",
 
     # ------------------------------------------------------------- dataset extras
     "dataset.integrity": "Intégrité des fichiers et formats",

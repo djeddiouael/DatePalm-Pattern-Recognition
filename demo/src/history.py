@@ -95,6 +95,29 @@ def recent(limit: int = 200) -> list[dict]:
         return []
 
 
+def delete(ids: list[int]) -> int:
+    """Delete specific rows by id. Returns number of rows removed."""
+    if not ids:
+        return 0
+    try:
+        with _LOCK, _conn() as c:
+            marks = ",".join("?" for _ in ids)
+            cur = c.execute(f"DELETE FROM analyses WHERE id IN ({marks})", ids)
+            return cur.rowcount
+    except Exception:
+        return 0
+
+
+def clear_all() -> int:
+    """Delete every row. Returns number of rows removed."""
+    try:
+        with _LOCK, _conn() as c:
+            cur = c.execute("DELETE FROM analyses")
+            return cur.rowcount
+    except Exception:
+        return 0
+
+
 def count() -> int:
     try:
         with _LOCK, _conn() as c:

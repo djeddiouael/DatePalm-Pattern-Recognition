@@ -70,6 +70,19 @@ if st.button(i18n.t("batch.run"), type="primary", use_container_width=True):
             match = didx.match(data) if didx else {"status": "unavailable"}
             row[i18n.t("batch.col_match")] = i18n.t(f"match.st_{match['status']}")
 
+            if match.get("status") == "external":
+                row[i18n.t("batch.col_gate")] = i18n.t("mon.rejected")
+                row[i18n.t("batch.col_reason")] = i18n.t("reason.dataset_external")
+                n_skipped += 1
+                history.record(
+                    filename=uf.name, model="SVM + LBP", gate_status="REJECTED",
+                    prediction=None, class_idx=None, latency_ms=None,
+                    match=match, reasons=[{"code": "dataset_external"}],
+                    source="batch",
+                )
+                rows.append(row)
+                continue
+
             analysis = inference.analyze_svm_lbp(model, gate, data, uf.name)
             g = analysis["gate"]
             row[i18n.t("batch.col_gate")] = i18n.t(
@@ -109,6 +122,7 @@ if st.button(i18n.t("batch.run"), type="primary", use_container_width=True):
         rows.append(row)
 
     progress.empty()
+    st.toast(i18n.t("batch.done", ok=n_ok, n=len(uploaded_files)), icon="✅")
     st.success(i18n.t("batch.done", ok=n_ok, n=len(uploaded_files)))
     if n_skipped:
         st.warning(i18n.t("batch.skipped", n=n_skipped))
