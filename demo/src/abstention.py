@@ -90,6 +90,71 @@ def _quality_gate(orig_size: tuple[int, int], gray: np.ndarray) -> list[dict]:
     return reasons
 
 
+def screen_domain(
+    model,
+    gate: "AbstentionGate | None",
+    image_bytes: bytes,
+    filename: str = "",
+) -> dict[str, Any]:
+    """Model-agnostic domain gate: validity + quality + OOD distance.
+
+    Used for deep models (ResNet50 / SimCLR) which have no SVM decision
+    margin. ``model`` is only needed for its scaler step (the SVM pipeline
+    artifact); pass ``model=None, gate=None`` to run validity+quality only.
+    Only ``STATUS_ACCEPTED`` reports should proceed to classification.
+    """
+    report: dict[str, Any] = {
+        "status": STATUS_ACCEPTED,
+        "reasons": [],
+        "checks": {},
+    }
+
+    # ---- 1. hard validity -------------------------------------------------
+    try:
+        image_utils.validate_upload(image_bytes, filename)
+    except image_utils.InvalidImageError as exc:
+        report["status"] = STATUS_REJECTED
+        report["reasons"].append({"code": exc.code, "params": exc.params})
+        return report
+
+    image = image_utils.decode_image(image_bytes)
+    gray = preprocessing.preprocess_image(image)
+    quality_reasons = _quality_gate(image.size, gray)
+    if quality_reasons:
+        report["status"] = STATUS_REJECTED
+        report["reasons"].extend(quality_reasons)
+        return report
+
+    # ---- 2. domain gate (needs scaler + calibration) ----------------------
+    if model is None or gate is None:
+        report["checks"]["domain_check"] = "skipped (no calibration)"
+        return report
+
+    features = preprocessing.extract_features(gray)
+    x_scaled = model.named_steps["scaler"].transform(features.reshape(1, -1))
+    dist, _idx = gate.tree.query(x_scaled, k=1)
+    ood_distance = float(dist[0])
+    thr = gate.thresholds
+    report["checks"] = {
+        "ood_distance": round(ood_distance, 3),
+        "ood_reject_threshold": round(thr["ood_reject_distance"], 3),
+        "ood_uncertain_threshold": round(thr["ood_uncertain_distance"], 3),
+        "matches_reference_sample": bool(ood_distance < thr["duplicate_distance"]),
+        "reference_set": f"{gate.n_val} validation images",
+        "gate_scope": "domain-only (deep model — no SVM margin)",
+    }
+
+    if ood_distance > thr["ood_reject_distance"]:
+        report["status"] = STATUS_REJECTED
+        report["reasons"].append({"code": "ood_reject", "params": {}})
+        return report
+    if ood_distance > thr["ood_uncertain_distance"]:
+        report["status"] = STATUS_UNCERTAIN
+        report["reasons"].append({"code": "domain_edge", "params": {}})
+        return report
+    return report
+
+
 def screen_image(
     model,
     gate: AbstentionGate,

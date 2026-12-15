@@ -151,6 +151,14 @@ STR = {
         "en": "Running {model} inference…",
         "ar": "جارٍ تشغيل استدلال {model}…",
     },
+    "detection.blocked_by_gate": {
+        "en": "Classification skipped — the image failed domain validation. No prediction was produced.",
+        "ar": "تم تخطي التصنيف — الصورة لم تجتز التحقق من المجال. لم يُنتج أي تنبؤ.",
+    },
+    "detection.blocked_by_match": {
+        "en": "Classification blocked — this image does not resemble any dataset sample (external image).",
+        "ar": "التصنيف محظور — هذه الصورة لا تشبه أي عينة من البيانات (صورة خارجية).",
+    },
     "detection.model_missing": {
         "en": "Model artifact not found. Copy E2_SVM.joblib into demo/models/.",
         "ar": "ملف النموذج غير موجود. انسخ E2_SVM.joblib إلى demo/models/.",
@@ -220,6 +228,10 @@ STR = {
     "reason.domain_edge": {
         "en": "Image is near the edge of the supported domain",
         "ar": "الصورة قريبة من حافة المجال المدعوم",
+    },
+    "reason.dataset_external": {
+        "en": "Image does not resemble any dataset sample — external images are not classified.",
+        "ar": "الصورة لا تشبه أي عينة من البيانات — الصور الخارجية لا تُصنَّف.",
     },
     "gate.check.ood_distance": {"en": "OOD distance", "ar": "مسافة OOD"},
     "gate.check.ood_reject_threshold": {"en": "reject threshold", "ar": "عتبة الرفض"},
@@ -660,13 +672,13 @@ STR = {
     "match.file_label": {"en": "Dataset file", "ar": "ملف Dataset"},
     "match.dist_label": {"en": "Hash distance", "ar": "مسافة الهاش"},
     "match.note": {
-        "en": "Similarity is informational only — it does not affect the classification decision.",
-        "ar": "التشابه معلوماتي فقط — لا يؤثر على قرار التصنيف.",
+        "en": "Exact/near-duplicate/similar matches allow classification; an external image (no resemblance to any dataset sample) is NOT classified.",
+        "ar": "التطابقات التامة/شبه المكررة/المشابهة تسمح بالتصنيف؛ الصورة الخارجية (لا تشبه أي عينة) لا تُصنَّف.",
     },
     "match.via_md5": {"en": "byte-identical", "ar": "متطابق بايتيًا"},
     "match.external_note": {
-        "en": "An external leaf photo is NOT rejected for being absent from the dataset.",
-        "ar": "صورة ورقة خارجية لا تُرفض لمجرد غيابها عن Dataset.",
+        "en": "This image does not resemble any dataset sample — classification is blocked for all models.",
+        "ar": "هذه الصورة لا تشبه أي عينة من البيانات — التصنيف محظور على جميع النماذج.",
     },
     "match.st_exact": {"en": "Exact", "ar": "تطابق تام"},
     "match.st_near_dup": {"en": "Near-dup", "ar": "شبه مكرر"},
@@ -970,8 +982,8 @@ STR = {
     },
     "transp.ood_title": {"en": "7. OOD detection & abstention limits", "ar": "7. حدود كشف OOD والامتناع"},
     "transp.ood_body": {
-        "en": "The gate uses kNN distance in HOG+LBP space against 399 validation reference vectors + SVM decision margins. It reliably catches gross domain shift (non-leaf photos, corruption) but can miss subtle OOD cases; 'external' dataset matches are informational only and never force rejection. No softmax confidence is shown because SVC was trained with probability=False.",
-        "ar": "تستخدم البوابة مسافة kNN في فضاء HOG+LBP مقابل 399 متجه مرجعي من التحقق + هوامش قرار SVM. تلتقط بفعالية تحول النطاق الجسيم (صور غير أوراق، تلف) لكن قد تفوت حالات OOD خفية؛ تطابقات 'خارجي' إعلامية فقط ولا تفرض الرفض أبدًا. لا تُعرض ثقة softmax لأن SVC دُرِّب بـ probability=False.",
+        "en": "All models pass a shared domain gate: file validity, image quality (resolution, non-blank), and kNN distance in HOG+LBP space against 399 validation reference vectors. Images outside the domain are rejected before any classifier runs. The SVM additionally uses decision-function margins; deep models rely on the domain gate plus their softmax outputs. Separately, the perceptual dataset match blocks classification entirely when an image resembles no dataset sample ('external').",
+        "ar": "كل النماذج تمر عبر بوابة مجال مشتركة: صلاحية الملف، جودة الصورة (الدقة، عدم الفراغ)، ومسافة kNN في فضاء HOG+LBP مقابل 399 متجه مرجعي من التحقق. الصور خارج المجال تُرفض قبل تشغيل أي مصنّف. يضيف SVM هوامش دالة القرار؛ تعتمد النماذج العميقة على بوابة المجال ومخرجات softmax. وبشكل منفصل، تمنع مطابقة dataset الإدراكية التصنيف كليًا عندما لا تشبه الصورة أي عينة ('خارجي').",
     },
     "transp.repro_title": {"en": "8. Reproducibility", "ar": "8. إعادة الإنتاج"},
     "transp.repro_body": {

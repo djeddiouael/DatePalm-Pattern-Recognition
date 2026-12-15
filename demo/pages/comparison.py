@@ -7,8 +7,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import pandas as pd
 import streamlit as st
-from src import (abstention, activity, history, i18n, image_utils,
-                 inference, model_loader, ui)
+from src import (abstention, activity, dataset_match, history, i18n,
+                 image_utils, inference, model_loader, ui)
 
 ui.page_setup(i18n.t("comparison.title"), i18n.t("comparison.subtitle"))
 
@@ -61,6 +61,21 @@ can_run = uploaded is not None and uploaded.size <= image_utils.MAX_FILE_SIZE_BY
 if st.button(i18n.t("comparison.compare"), type="primary", disabled=not can_run,
              use_container_width=True):
     file_bytes = uploaded.getvalue()
+
+    # Dataset identity matching — shared by all compared models.
+    # "external" images are never classified.
+    match = None
+    try:
+        didx = st.cache_resource(dataset_match.DatasetIndex)()
+        match = didx.match(file_bytes)
+    except dataset_match.DatasetIndexUnavailableError:
+        match = {"status": "unavailable"}
+    except Exception:
+        match = None
+    external_block = bool(match and match.get("status") == "external")
+    if match:
+        ui.render_match(match)
+
     results = []
     errors = []
     gate_reports = []
@@ -68,6 +83,16 @@ if st.button(i18n.t("comparison.compare"), type="primary", disabled=not can_run,
     for i, key in enumerate(chosen):
         progress.progress(int(i / len(chosen) * 100),
                           text=i18n.t("comparison.running_one", model=status[key]["display"]))
+        if external_block:
+            history.record(
+                filename=uploaded.name,
+                model=status[key]["display"],
+                gate_status="REJECTED",
+                prediction=None, class_idx=None, latency_ms=None,
+                match=match, reasons=[{"code": "dataset_external"}],
+                source="comparison",
+            )
+            continue
         try:
             if key == "svm_lbp":
                 model = st.cache_resource(model_loader.load_svm_lbp)()
@@ -91,6 +116,27 @@ if st.button(i18n.t("comparison.compare"), type="primary", disabled=not can_run,
                 if res is not None:
                     results.append(res)
             else:
+                # Domain gate shared across models (validity + OOD distance).
+                try:
+                    svm_pipe = st.cache_resource(model_loader.load_svm_lbp)()
+                    gate = st.cache_resource(abstention.AbstentionGate)()
+                    dreport = abstention.screen_domain(
+                        svm_pipe, gate, file_bytes, uploaded.name)
+                except Exception:
+                    dreport = abstention.screen_domain(
+                        None, None, file_bytes, uploaded.name)
+                if dreport["status"] != abstention.STATUS_ACCEPTED:
+                    if dreport not in gate_reports:
+                        gate_reports.append(dreport)
+                    history.record(
+                        filename=uploaded.name,
+                        model=status[key]["display"],
+                        gate_status=dreport["status"],
+                        prediction=None, class_idx=None, latency_ms=None,
+                        match=None, reasons=dreport.get("reasons", []),
+                        source="comparison",
+                    )
+                    continue
                 res = inference.predict_deep(key, file_bytes, uploaded.name)
                 activity.record("ACCEPTED", res)
                 history.record(
@@ -110,6 +156,8 @@ if st.button(i18n.t("comparison.compare"), type="primary", disabled=not can_run,
     progress.progress(100, text="Done")
     progress.empty()
 
+    if external_block:
+        st.info(i18n.t("detection.blocked_by_match"))
     for err in errors:
         st.warning(err)
 

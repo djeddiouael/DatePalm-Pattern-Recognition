@@ -175,6 +175,18 @@ if st.button(i18n.t("detection.analyze"), type="primary", disabled=not can_analy
              use_container_width=True):
     file_bytes = uploaded.getvalue()
 
+    # Dataset identity matching — shared by ALL models. An "external"
+    # image (no resemblance to any dataset sample) is never classified.
+    match = None
+    try:
+        didx = st.cache_resource(dataset_match.DatasetIndex)()
+        match = didx.match(file_bytes)
+    except dataset_match.DatasetIndexUnavailableError:
+        match = {"status": "unavailable"}
+    except Exception:
+        match = None
+    external_block = bool(match and match.get("status") == "external")
+
     if selected == "svm_lbp":
         # Abstention gate: validate domain & uncertainty BEFORE classifying.
         try:
@@ -186,23 +198,21 @@ if st.button(i18n.t("detection.analyze"), type="primary", disabled=not can_analy
             gate = model = None
 
         if gate is not None:
-            # Dataset identity matching (informational — never blocks).
-            match = None
-            try:
-                didx = st.cache_resource(dataset_match.DatasetIndex)()
-                match = didx.match(file_bytes)
-            except dataset_match.DatasetIndexUnavailableError:
-                match = {"status": "unavailable"}
-            except Exception:
-                match = None
-
-            with st.spinner(i18n.t("detection.validating")):
-                try:
-                    analysis = inference.analyze_svm_lbp(
-                        model, gate, file_bytes, uploaded.name)
-                except Exception as exc:
-                    st.error(i18n.t("detection.analysis_failed", exc=exc))
-                    analysis = None
+            if external_block:
+                # Screen the domain but never classify an external image.
+                analysis = {"gate": abstention.screen_image(
+                    model, gate, file_bytes, uploaded.name), "result": None}
+                analysis["gate"]["status"] = abstention.STATUS_REJECTED
+                analysis["gate"]["reasons"].append(
+                    {"code": "dataset_external", "params": {}})
+            else:
+                with st.spinner(i18n.t("detection.validating")):
+                    try:
+                        analysis = inference.analyze_svm_lbp(
+                            model, gate, file_bytes, uploaded.name)
+                    except Exception as exc:
+                        st.error(i18n.t("detection.analysis_failed", exc=exc))
+                        analysis = None
 
             if analysis is not None:
                 activity.record(analysis["gate"]["status"], analysis["result"])
@@ -223,23 +233,34 @@ if st.button(i18n.t("detection.analyze"), type="primary", disabled=not can_analy
                     ui.render_result(analysis["result"])
                     st.caption(i18n.t("detection.after_gate"))
                     st.page_link("pages/analyze.py", label=i18n.t("detection.compare_link"))
+                elif external_block:
+                    st.info(i18n.t("detection.blocked_by_match"))
     else:
-        # Deep models: dataset matching stays informational; no SVM gate.
-        match = None
+        # Deep models: same domain gate (validity + quality + OOD distance),
+        # no SVM margin — that check is classifier-specific.
         try:
-            didx = st.cache_resource(dataset_match.DatasetIndex)()
-            match = didx.match(file_bytes)
-        except dataset_match.DatasetIndexUnavailableError:
-            match = {"status": "unavailable"}
+            svm_pipe = st.cache_resource(model_loader.load_svm_lbp)()
+            gate = st.cache_resource(abstention.AbstentionGate)()
+            gate_report = abstention.screen_domain(
+                svm_pipe, gate, file_bytes, uploaded.name)
         except Exception:
-            match = None
+            gate_report = abstention.screen_domain(
+                None, None, file_bytes, uploaded.name)
 
-        with st.spinner(i18n.t("detection.running_deep", model=status[selected]["display"])):
-            try:
-                res = inference.predict_deep(selected, file_bytes, uploaded.name)
-            except Exception as exc:
-                st.error(i18n.t("detection.analysis_failed", exc=exc))
-                res = None
+        ui.render_gate(gate_report)
+        ui.render_match(match)
+
+        res = None
+        if external_block:
+            st.info(i18n.t("detection.blocked_by_match"))
+        elif gate_report["status"] == abstention.STATUS_ACCEPTED:
+            with st.spinner(i18n.t("detection.running_deep", model=status[selected]["display"])):
+                try:
+                    res = inference.predict_deep(selected, file_bytes, uploaded.name)
+                except Exception as exc:
+                    st.error(i18n.t("detection.analysis_failed", exc=exc))
+        else:
+            st.info(i18n.t("detection.blocked_by_gate"))
 
         if res is not None:
             activity.record("ACCEPTED", res)
@@ -253,7 +274,6 @@ if st.button(i18n.t("detection.analyze"), type="primary", disabled=not can_analy
                 match=match,
                 reasons=[],
             )
-            ui.render_match(match)
             ui.render_result(res)
 
 ui.disclaimer()
