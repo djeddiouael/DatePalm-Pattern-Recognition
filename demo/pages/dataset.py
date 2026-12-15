@@ -195,17 +195,51 @@ st.caption(i18n.t("dataset.gallery_note"))
 samples_dir = Path(__file__).resolve().parents[1] / "assets" / "samples"
 sample_files = sorted(samples_dir.glob("*.jpg")) + sorted(samples_dir.glob("*.jpeg")) + sorted(samples_dir.glob("*.png"))
 if sample_files:
-    cols = st.columns(3)
-    for i, f in enumerate(sample_files):
-        if f.name.startswith("brown"):
-            cls_idx = 0
-        elif f.name.startswith("healthy"):
-            cls_idx = 1
-        else:
-            cls_idx = 2
-        with cols[i % 3]:
-            st.image(str(f), use_container_width=True)
-            st.caption(i18n.class_name(cls_idx))
+    import base64
+
+    def _cls_of(name: str) -> int:
+        if name.startswith("brown"):
+            return 0
+        if name.startswith("healthy"):
+            return 1
+        return 2
+
+    by_class: dict[int, list] = {0: [], 1: [], 2: []}
+    for f in sample_files:
+        by_class[_cls_of(f.name)].append(f)
+
+    rows_html = ""
+    for cls_idx in (0, 1, 2):
+        files = by_class[cls_idx]
+        if not files:
+            continue
+        cells = ""
+        for f in files:
+            b64 = base64.b64encode(f.read_bytes()).decode("ascii")
+            cells += (
+                f'<td style="padding:.4rem .5rem;text-align:center;">'
+                f'<img src="data:image/jpeg;base64,{b64}" '
+                f'style="width:100%;max-width:180px;border-radius:10px;'
+                f'border:1px solid #e6e9ee;display:block;margin:0 auto;"/>'
+                f'<div style="font-size:.72rem;color:#6b7280;margin-top:.3rem;">'
+                f'{f.name}</div></td>'
+            )
+        rows_html += (
+            f'<tr>'
+            f'<td style="padding:.5rem .8rem;vertical-align:middle;white-space:nowrap;">'
+            f'<span class="dpr-dot" style="display:inline-block;width:11px;height:11px;'
+            f'border-radius:50%;background:{ui.CLASS_COLORS[cls_idx]};margin-inline-end:.45rem;"></span>'
+            f'<b>{i18n.class_name(cls_idx)}</b><br/>'
+            f'<span style="font-size:.74rem;color:#9ca3af;font-style:italic;">'
+            f'{i18n.t(f"class.{cls_idx}.sci")}</span></td>'
+            f'{cells}</tr>'
+        )
+    st.markdown(
+        f'<div class="dpr-card" style="padding:.8rem 1rem;overflow-x:auto;">'
+        f'<table style="border-collapse:collapse;width:100%;">{rows_html}</table>'
+        f'</div>',
+        unsafe_allow_html=True,
+    )
 else:
     st.info(i18n.t("dataset.gallery_note"))
 
